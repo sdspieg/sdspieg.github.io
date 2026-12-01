@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_sha256": "a36b350f5f1493ad3d34bff087794813a9274bcc2c42b8da76c6913cd612638e",
+  "release_sha256": "01253cfdae3d3ff72098c65f7ef6d3dc318601fb63cd92add1c1959579c46385",
   "files": {
     "assets/ccny_logo.svg": "62d9c7c8cdc62c18460cd29feefef873e36cb9005b7b97238c5913c0ecec860f",
     "assets/ccny_logo_white.svg": "b1735d40476b1af8961110b8458e3e223a73e38e1ab8840f7b37e08b200226b0",
@@ -9,13 +9,13 @@
     "assets/hcss_beeldmerk_light.png": "5f69678ad82aeccc21461b0505faae18df657f64baf07471ba6abf5052efd3ee",
     "assets/plotly.min.js": "122e3be346d66616944d0b83eaaf7242581508c3c1cfa0995a17af0d83eff770",
     "assets/rubase_logo.svg": "4e07703a813499f216866158385325137ea2407f26cbd06c0443e686ddad204b",
-    "canonical.js": "17df77c53ceef8ad66e8058b374b83687b942c8f9515caa69aa662450fea5e07",
-    "canonical.json": "de84e690b60332d9629b2384cccc70c0558bbfd60f337a30ed9023738e097e97",
+    "canonical.js": "454d4d694046c3a5c898fafab48e9418a3ff724a3923cd928603f2b85fc1b20c",
+    "canonical.json": "80cceb04caf3c3cc7473f73c32ba788dfe153f63076cc197d7bc811bca625c9c",
     "data.js": "c9e9ec2a5529022b843f4d54d2c8d2834d2d19a73382c25dd01b892b4c026b7a",
     "evidence.js": "a254b43e5cb1c03f97bb06ac8e4a7dc7f844d2da19ada23f594420ec30d62097",
-    "index.html": "c95054301b87860c6862d18ff6f281469f51fa6d870ec7c9a66b6b8e92fe01de",
+    "index.html": "89a84666cceb1f7615e268878f83671bb3df8c13865e961ee0f2ffd433070b99",
     "observatory.css": "3cdb9a224fd2916a67c91f9054f197f497d5e1e9465a75b74ed63350c5c2bfe1",
-    "observatory.js": "0d2ec6f2380673732c6d33a2997fee99060805e6cd6195043db94575fd0cf7f8"
+    "observatory.js": "72b1ed1fc1ee40f448e844d9dae66eba1758cda927d1dcacbe64d9091213b80e"
   },
   "score_cells": 182,
   "historical_score_cells": 182,
