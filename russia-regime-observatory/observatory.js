@@ -132,7 +132,7 @@ let renderQueue=Promise.resolve();
 function render(tab=current.tab){renderQueue=renderQueue.catch(()=>{}).then(()=>renderNow(tab));return renderQueue;}
 async function renderNow(tab=current.tab){
  current.tab=tab;const epoch=++renderEpoch;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));
- Object.values(charts).forEach(c=>Plotly.purge(c.node));charts={};const container=document.getElementById('views');container.innerHTML='';document.getElementById('filterStatus').textContent=visibleRows().length+' weeks selected';window.regimeReady=false;
+ Object.values(charts).forEach(c=>Plotly.purge(c.node));charts={};const container=document.getElementById('views');container.innerHTML='';for(const id of ['fromDate','toDate','smooth'])document.getElementById(id).disabled=tab==='mortality';document.getElementById('filterStatus').textContent=tab==='mortality'?'Mortality archive · separate event dates and source vintage':visibleRows().length+' weeks selected';window.regimeReady=false;
  try{if(['overview','metrics','momentum','drivers','correlations','trajectory'].includes(tab))await renderCharts(tab,container);else if(tab==='mortality')await renderMortality(container);else if(tab==='evidence')renderEvidence(container);else if(tab==='method')renderMethod(container);else if(tab==='data')renderData(container);if(epoch===renderEpoch){window.regimeReady=true;window.regimeChartRegistry=charts;}}
  catch(e){console.error(e);container.insertAdjacentHTML('beforeend','<p class="failed" role="alert">The view could not finish rendering: '+esc(e.message)+'</p>');throw e;}
 }
