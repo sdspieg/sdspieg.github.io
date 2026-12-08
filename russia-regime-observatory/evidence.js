@@ -953,5 +953,204 @@ window.REGIME_EVIDENCE={
     },
     "interpretation": "No newly demonstrated political conversion. Formal legislative coordination, continued bank intermediation and stable aggregate consumer sentiment are meaningful counterevidence against immediate collapse. Three maximum scores expose scale saturation, not certainty of failure.",
     "reliability": "URLs and titles grounded in retrieved article records; AP article verified through its syndicated Washington Post version dated 24 November. Reuters reports attributed official/company claims, not independently audited damage. CBR official aggregate figures, Interfax and Frank Media share underlying data. Levada fieldwork predates this reporting period. Draft laws and proposed sanctions are not enacted; remand is not conviction. No article-level citations fabricated for pre-October legacy observations."
+  },
+  "2026-12-04": {
+    "period": "2026-11-28/2026-12-04",
+    "provenance": "prospective_v2",
+    "narrative": "Reporting interval after 2026-11-27T08:12:53+01:00 through 2026-12-04T08:02:51+01:00 (07:02:51 UTC). Reviewed new publications through 3 December 2026 across 14 dated Russian-language, independent, and official sources. On 30 November Putin signed the 2027–2029 budget package (Federal Law 358-FZ; planned 2027 deficit RUB 5.44tn / 2.2% GDP), reinforcing formal legislative-executive coordination. IStories (30 Nov) documented Serbian citizenship granted in April 2025 to VTB head Andrei Kostin's son, indicating elite-family optionality rather than political defection. On 1 December Levada published November fieldwork (n=1,625) showing a series-high 68% favoring peace negotiations alongside 71% nominal support for military actions and 47% expecting greatest difficulties ahead; on 3 December Levada reported ~60% citing rising prices and 37% citing war/sanctions (+6pp y/y). In domestic financing, Finance Minister Siluanov reduced 2026 planned borrowing by RUB 200–300bn amid weak fixed-rate bond demand (Reuters, 1 Dec), while weekly inflation slowed to 0.19% (Interfax, 2 Dec). Operational capacity strain surfaced as the Central Bank signaled reliance on surveys for its December rate decision because Rosstat statistics remained delayed after cyberattacks (Reuters/Investing.com, 2 Dec) and Deputy PM Novak called for prioritizing state tasks in fuel supply (Prime, 2 Dec). Coercive intensification continued with new criminal cases against Mikhail Fishman and Ekaterina Shulman (OVD-Info, 2 Dec), St Petersburg's refusal of a 10 December Yabloko rally (1 Dec), Rosgvardiya attendance at a Moscow prisoner-letter evening (2 Dec), and a five-day administrative arrest of a pro-government activist (3 Dec). Under the prospective v2 operational rubric and baseline-continuity rule (effective 4 December 2026), all seven indicators remain unchanged from 27 November (2.0 / 4.2 / 4.2 / 2.4 / 5.0 / 5.0 / 5.0; Stress 4.488, Rupture 3.288, Gap 1.200).",
+    "coding": {
+      "scores": {
+        "elite_rupture": 2,
+        "elite_divergence": 4.2,
+        "public_dissatisfaction": 4.2,
+        "mobilized_dissent": 2.4,
+        "structural_stress": 5,
+        "coercive_securitization": 5,
+        "state_capacity_erosion": 5
+      },
+      "rationale": {
+        "elite_rupture": "2.0 unchanged (prospective v2 continuity rule). Putin signed the 2027–2029 federal budget on 30 November after Duma and Federation Council passage, demonstrating formal institutional coordination. IStories reporting of Serbian citizenship for VTB chief Kostin's family reflects April 2025 personal hedging, not political defection. No senior or silovik break meets the 3.0 threshold.",
+        "elite_divergence": "4.2 unchanged (prospective v2 continuity rule). Elite-family citizenship optionality (IStories, 30 Nov) and fiscal trade-offs around reduced bond borrowing (Reuters, 1 Dec) align with deep contained divergence (4.0 band), while Kremlin cohesion messaging (Moscow Times, 2 Dec) and enacted budget coordination rule out uncontained conflict (5.0).",
+        "public_dissatisfaction": "4.2 unchanged (prospective v2 continuity rule). Levada (1 Dec; fieldwork 17–25 Nov) recorded a series-high 68% favoring peace negotiations and 47% expecting major difficulties ahead, while Levada (3 Dec) showed ~60% citing rising prices and 37% war/sanctions (+6pp y/y). However, 71% still expressed support for Russian military actions and fieldwork reflects November attitudes rather than a new December break; fits the 4.0 band without a threshold shift.",
+        "mobilized_dissent": "2.4 unchanged (prospective v2 continuity rule). St Petersburg authorities preemptively refused a planned 10 December Yabloko rally (OVD-Info, 1 Dec), and Rosgvardiya intervened at a Moscow prisoner-letter evening (OVD-Info, 2 Dec). Planned attendance is not realized protest, and small solidarity gatherings do not constitute recurring multi-region collective mobilization (3.0).",
+        "structural_stress": "5.0 ceiling unchanged (prospective v2 continuity rule). Enactment of the 2027–2029 war budget with a RUB 5.44tn planned deficit, weak fixed-rate OFZ bond demand prompting RUB 200–300bn lower 2026 borrowing plans (Reuters, 1 Dec), and state fuel prioritization (Prime, 2 Dec) confirm acute systemic strain. Moderating weekly CPI (0.19%, Interfax 2 Dec) and lower prospective borrowing qualify immediate collapse claims without warranting a move below the 5.0 ceiling.",
+        "coercive_securitization": "5.0 ceiling unchanged (prospective v2 continuity rule). New criminal cases registered against Mikhail Fishman and Ekaterina Shulman (OVD-Info, 2 Dec), preemptive rally refusal in St Petersburg (1 Dec), National Guard intervention in Moscow (2 Dec), and a five-day administrative arrest of a pro-government activist (3 Dec) demonstrate continuous coercive saturation across opposition and loyalist spheres. Scale ceiling remains 5.0.",
+        "state_capacity_erosion": "5.0 ceiling unchanged (prospective v2 continuity rule). Central Bank reliance on surveys for its December rate decision due to delayed Rosstat hard statistics after late-October/early-November cyberattacks (Reuters/Investing.com, 2 Dec) and Deputy PM Novak's prioritization of state tasks in fuel supply amid reduced November gasoline output (Prime, 2 Dec) confirm ongoing operational impairment. Continued weekly CPI publication and active policy adaptation show residual capacity rather than systemic breakdown, keeping the indicator at the 5.0 ceiling."
+      },
+      "summary": "Adjudicated on 8 December 2026 from the 4 December cloud run (conversation 6b126722-8858-83eb-98fb-235b2fbadc06) under the prospective v2 operational rubric and baseline-continuity rule (effective 4 December 2026). All seven indicators retain their 27 November values with explicit rationales, supporting excerpts, and counterevidence."
+    },
+    "sources": [
+      {
+        "publisher": "Garant / Ministry of Finance",
+        "date": "2026-11-30",
+        "title": "Информация Минфина России от 30.11.2026 «Президент России Владимир Путин подписал законы \"бюджетного пакета\"»",
+        "url": "https://base.garant.ru/415373789/",
+        "dimension": [
+          "structural_stress",
+          "elite_rupture"
+        ],
+        "qualification": "Official Ministry of Finance notice reproduced by Garant. Confirms enactment on 30 November of Federal Law 358-FZ (2027–2029 federal budget) after Duma adoption on 24 November and Federation Council approval on 27 November; Interfax (1 Dec) reports planned 2027 deficit of RUB 5.44tn (2.2% GDP). Formal legislative and executive coordination is counterevidence for elite rupture; planned expenditure is not realized fiscal outturn.",
+        "counterevidence": true
+      },
+      {
+        "publisher": "IStories",
+        "date": "2026-11-30",
+        "title": "Сыну главы ВТБ Андрея Костина выдали паспорт Сербии «за заслуги» перед страной с безвизом в ЕС",
+        "url": "https://istories.media/stories/2026/11/30/sinu-glavi-vtb-andreya-kostina-vidali-pasport-serbii-za-zaslugi-pered-stranoi-s-bezvizom-v-yes/",
+        "dimension": [
+          "elite_divergence",
+          "elite_rupture"
+        ],
+        "qualification": "Investigative report by Nikita Kondratyev citing Serbia's official legal gazette. Underlying decision dates to April 2025, published 30 November 2026; documents elite-family optionality/hedging rather than current political defection. Underlying Serbian gazette not independently fetched.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "Levada Center",
+        "date": "2026-12-01",
+        "title": "Конфликт с Украиной в ноябре 2026 года: внимание, поддержка, отношение к переговорам и посредничеству США",
+        "url": "https://www.levada.ru/2026/12/01/konflikt-s-ukrainoi-v-noyabre-2026-goda/",
+        "dimension": [
+          "public_dissatisfaction"
+        ],
+        "qualification": "Fieldwork 17–25 November 2026 (n=1,625, in-home interviews); published 1 December. Series-high 68% favor peace negotiations and 47% expect greatest difficulties ahead, while 71% express support for Russian military actions and 25% favor continuing hostilities. Peace preference and military-action support coexist; authoritarian response bias and fieldwork lag apply.",
+        "counterevidence": true
+      },
+      {
+        "publisher": "Levada Center",
+        "date": "2026-12-03",
+        "title": "Представления о наиболее острых проблемах российского общества: ноябрь 2026",
+        "url": "https://www.levada.ru/2026/12/03/predstavleniya-o-problemah-noyabr-2026/",
+        "dimension": [
+          "public_dissatisfaction",
+          "structural_stress"
+        ],
+        "qualification": "Published 3 December from November fieldwork (~60% cite rising prices; 37% cite war/Western conflict/sanctions, +6pp y/y). Same polling organization as 1 December release rather than independent replication; reflects economic anxiety without established regime rejection.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "OVD-Info",
+        "date": "2026-12-01",
+        "title": "В Петербурге запретили митинг против запрета митингов. Власти сослались на запрет митингов",
+        "url": "https://ovd.info/express-news/2026/12/01/v-peterburge-zapretili-miting-protiv-zapreta-mitingov-vlasti-soslalis-na",
+        "dimension": [
+          "mobilized_dissent",
+          "coercive_securitization"
+        ],
+        "qualification": "Petrogradsky district administration refused approval for a Yabloko rally planned for 10 December (projected attendance 200), corroborated by Kommersant and Fontanka citing party/administration sources. Reflects preemptive coercion under a 17 November decree; planned attendance is not realized protest.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "OVD-Info",
+        "date": "2026-12-02",
+        "title": "«Пишут письма ВСУ»: в Москве Z-активисты вызвали Росгвардию на вечер писем политзаключенным",
+        "url": "https://ovd.info/express-news/2026/12/02/pishut-pisma-vsu-v-moskve-z-aktivisty-vyzvali-rosgvardiyu-na-vecher-pisem",
+        "dimension": [
+          "mobilized_dissent",
+          "coercive_securitization"
+        ],
+        "qualification": "Based on RusNews/SOTAvision reporting; exact event date not separately specified in reviewed excerpt. National Guard officers intervened at a Moscow letter-writing evening for political prisoners. Realized small-scale solidarity, not mass opposition mobilization; attendance unknown.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "OVD-Info",
+        "date": "2026-12-02",
+        "title": "Против журналиста Михаила Фишмана возбудили дело о военных «фейках» и «иноагентских» нарушениях",
+        "url": "https://ovd.info/express-news/2026/12/02/protiv-zhurnalista-mikhaila-fishmana-vozbudili-delo-o-voennykh-feykakh-i",
+        "dimension": [
+          "coercive_securitization"
+        ],
+        "qualification": "Cites Mediazona on Simonovsky district court registration of a new criminal case against journalist Mikhail Fishman, distinct from his 12 November sentence. Procedural escalation, not conviction.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "OVD-Info",
+        "date": "2026-12-02",
+        "title": "Против Екатерины Шульман возбудили уголовное дело из-за сотрудничества с Центром Карнеги",
+        "url": "https://ovd.info/express-news/2026/12/02/protiv-ekateriny-shulman-vozbudili-ugolovnoe-delo-iz-za-sotrudnichestva-s",
+        "dimension": [
+          "coercive_securitization"
+        ],
+        "qualification": "Cites Mediazona quoting prosecutors that a case against political scientist Ekaterina Shulman was referred to Tagansky court. New procedural step, not conviction; separate from earlier administrative/foreign-agent measures.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "OVD-Info",
+        "date": "2026-12-03",
+        "title": "Провластную активистку арестовали на 5 суток. Это может быть связано с постом с критикой Навального",
+        "url": "https://ovd.info/express-news/2026/12/03/provlastnuyu-aktivistku-arestovali-na-5-sutok-eto-mozhet-byt-svyazano-s",
+        "dimension": [
+          "coercive_securitization"
+        ],
+        "qualification": "Also reported by The Moscow Times (3 Dec). Five-day administrative arrest of a pro-government activist, possibly tied to a February 2021 post; causal attribution remains tentative in Russian reporting. Illustrates coercive spillover beyond anti-war opposition.",
+        "counterevidence": false
+      },
+      {
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "title": "Russia to borrow 200-300 bln roubles less than planned in 2026, Siluanov says",
+        "url": "https://www.reuters.com/world/russia-borrow-200-billion-300-billion-roubles-less-than-planned-2026-siluanov-2026-12-01/",
+        "dimension": [
+          "structural_stress",
+          "elite_divergence"
+        ],
+        "qualification": "Blocked to automated HTTP fetch (HTTP 401); preserved from 4 December Page review and Euronext syndication link. Finance Minister Siluanov lowered 2026 planned domestic borrowing to RUB 6.2–6.3tn from revised 6.5tn (originally 5.5tn) with only RUB 860bn of planned Q4 2.45tn bond sales placed in Oct–Nov. Weak fixed-rate OFZ demand indicates stress; lower prospective borrowing is counterevidence against immediate funding breakdown.",
+        "counterevidence": true
+      },
+      {
+        "publisher": "Interfax",
+        "date": "2026-12-02",
+        "title": "Инфляция в РФ с 24 по 30 ноября составила 0,19%, с начала года достигла 6,92%",
+        "url": "https://www.interfax.ru/business/1132951",
+        "dimension": [
+          "structural_stress",
+          "state_capacity_erosion"
+        ],
+        "qualification": "Reports weekly CPI at 0.19% for 24–30 November (down from 0.30% the prior week; YTD 6.92%, preliminary Nov 0.79%); Kommersant carries the same Rosstat figures (not independent replication); CBR (3 Dec) lists 6.87% Oct annual CPI vs 4% target and a 14% key rate. Moderating weekly price prints and continued CBR/Rosstat releases serve as counterevidence.",
+        "counterevidence": true
+      },
+      {
+        "publisher": "Reuters / Investing.com",
+        "date": "2026-12-02",
+        "title": "Surveys to guide Russia’s next key rate decision after cyberattacks on stats service",
+        "url": "https://www.investing.com/news/economy-news/surveys-to-guide-russias-next-key-rate-decision-after-cyberattacks-on-stats-service-5061124",
+        "dimension": [
+          "state_capacity_erosion"
+        ],
+        "qualification": "Blocked to automated HTTP fetch (HTTP 403); preserved from 4 December Page review alongside Rosstat's 5 November postponement notice. New development is a CBR adviser stating the Bank will rely on surveys for December's rate decision due to delayed Rosstat data after the 29 Oct – 1 Nov cyberattacks (attacker not established). Policy adaptation with surveys shows residual capacity alongside statistical disruption.",
+        "counterevidence": true
+      },
+      {
+        "publisher": "Prime",
+        "date": "2026-12-02",
+        "title": "Новак призвал исходить из государственных задач при топливообеспечении",
+        "url": "https://1prime.ru/20261202/novak-875721544.html",
+        "dimension": [
+          "state_capacity_erosion",
+          "structural_stress"
+        ],
+        "qualification": "Deputy PM Novak instructed prioritizing state tasks in fuel supply; Moscow Times (2 Dec) cites Reuters industry estimates of ~2.5m tonnes November gasoline output vs 3.4m tonnes in October after refinery strikes. Attributed estimates, not audited shortage totals; active allocation policy indicates residual state coordination.",
+        "counterevidence": true
+      },
+      {
+        "publisher": "The Moscow Times",
+        "date": "2026-12-02",
+        "title": "Russia’s Economy Can Withstand Standoff With NATO, Kremlin Says",
+        "url": "https://www.themoscowtimes.com/2026/12/02/russia-s-economy-can-withstand-standoff-with-nato-kremlin-says-a812436",
+        "dimension": [
+          "structural_stress",
+          "elite_divergence",
+          "elite_rupture"
+        ],
+        "qualification": "English edition (AI-assisted/editor reviewed; Russian original not separately fetched). Kremlin spokesperson Peskov asserted economic resilience while acknowledging need to concentrate forces and resources. Official messaging is cohesion/counterevidence rhetoric, not independent proof of macro capacity.",
+        "counterevidence": true
+      }
+    ],
+    "composite": {
+      "stress": 4.488,
+      "rupture": 3.288,
+      "gap": 1.2
+    },
+    "interpretation": "No newly demonstrated political conversion. Enacted 2027–2029 budget coordination, moderating weekly inflation (0.19%), lower planned domestic borrowing, and continued policy adaptation serve as counterevidence against immediate systemic collapse, even as structural stress, coercion, and operational capacity remain saturated at the 5.0 ceiling.",
+    "reliability": "Twelve of fourteen sources verified HTTP 200 against publisher text on 8 December 2026; Reuters (1 Dec, HTTP 401) and Investing.com (2 Dec, HTTP 403) remain blocked to automated fetch and retain archived 4 December Page summaries with explicit access gaps. Levada November fieldwork predates the reporting window and carries authoritarian response-bias caveats. Preemptive rally refusal is not realized collective action, and criminal filings are not convictions."
   }
 };

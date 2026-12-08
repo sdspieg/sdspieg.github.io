@@ -437,5 +437,26 @@ window.REGIME_DATA=[
       "OVD-Info",
       "Reuters"
     ]
+  ],
+  [
+    "2026-12-04",
+    2,
+    4.2,
+    4.2,
+    2.4,
+    5,
+    5,
+    5,
+    "Budget signed 30 Nov (planned 2027 deficit RUB 5.44tn); Levada 1 Dec recorded series-high 68% peace-talks preference alongside 71% military-action support and ~60% price concern; CBR signaled survey reliance after Rosstat delays; Novak prioritized state fuel supplies; lower planned OFZ borrowing and 0.19% weekly CPI temper acute pressure; new cases against Fishman/Shulman, Yabloko rally refusal and arrest of a pro-government activist. No organized elite rupture or realized mass protest; all scores unchanged under prospective v2 rubric, including three 5.0 ceilings.",
+    [
+      "Garant / Ministry of Finance",
+      "IStories",
+      "Levada Center",
+      "OVD-Info",
+      "Reuters",
+      "Interfax",
+      "Prime",
+      "The Moscow Times"
+    ]
   ]
 ];

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_sha256": "b117a243c6b3022143b557b0a3649366ba1a61c064dd086314ae4608dfef2112",
+  "release_sha256": "f59c35a4553c4b2010a5986928aa89d8bfad859b4e92ba84ea6669d44264314b",
   "files": {
     "assets/ccny_logo.svg": "62d9c7c8cdc62c18460cd29feefef873e36cb9005b7b97238c5913c0ecec860f",
     "assets/ccny_logo_white.svg": "b1735d40476b1af8961110b8458e3e223a73e38e1ab8840f7b37e08b200226b0",
@@ -9,15 +9,15 @@
     "assets/hcss_beeldmerk_light.png": "5f69678ad82aeccc21461b0505faae18df657f64baf07471ba6abf5052efd3ee",
     "assets/plotly.min.js": "122e3be346d66616944d0b83eaaf7242581508c3c1cfa0995a17af0d83eff770",
     "assets/rubase_logo.svg": "4e07703a813499f216866158385325137ea2407f26cbd06c0443e686ddad204b",
-    "canonical.js": "702c6f097b1e68ee2fc62cf0fa746356fcbd0844f054ce75d992695943b0b28b",
-    "canonical.json": "91535e5659a52d0465476d15a46225f90eab34cde57a16cd31e57cba2177715b",
-    "data.js": "c9e9ec2a5529022b843f4d54d2c8d2834d2d19a73382c25dd01b892b4c026b7a",
-    "evidence.js": "a254b43e5cb1c03f97bb06ac8e4a7dc7f844d2da19ada23f594420ec30d62097",
-    "index.html": "3ed407f027fc37c4e8bd23852c2d4130c757f55944b78401fed4aff40354eb91",
+    "canonical.js": "530c912ed682bb8869dc48a922e9e068de578000fe36c1fd5bc7a4825ba0a42b",
+    "canonical.json": "37cba2dc7525c988447acd5c623f1950d235633e9eb886262551910756f24266",
+    "data.js": "7e77698f64314ba10a2ed46beaf2ffbec494c507fc26df5892c28d1ba018a548",
+    "evidence.js": "035b2c94ab47ed98987d6523c0401cb67fdac340c71406984680867e01628dd8",
+    "index.html": "d17188ee349cbd805fedbf8d55679267ce77cbe367aae74dec6c1e984127983d",
     "observatory.css": "3cdb9a224fd2916a67c91f9054f197f497d5e1e9465a75b74ed63350c5c2bfe1",
-    "observatory.js": "0e8b50d2307cf4234b27bbeb9b8e351969ebcf2dea0ed3a59284e1d1bc44e009"
+    "observatory.js": "47c113d3b6c733b8e6acf5fc0e9520f6ef5a914ac04f297fa55e2731760a700f"
   },
-  "score_cells": 182,
+  "score_cells": 189,
   "historical_score_cells": 182,
-  "score_history_sha256": "e59a1df6793e5a356e0a7f348af5bb19d03f22144d95516be9c4f21fd156c583"
+  "score_history_sha256": "1be4043544547d1ba11b88a5262c8f4bbc5202c133f9d2a8325e08bdee32fa56"
 }
