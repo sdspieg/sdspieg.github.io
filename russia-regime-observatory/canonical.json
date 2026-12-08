@@ -11,7 +11,7 @@
       "version": "2.0-prospective",
       "effective_from": "2026-12-04",
       "scope_note": "Prospective operational coding standard governing weekly observations from 4 December 2026 onward. It does not recover or replace the unrecovered June–November 2026 original rubric; all 26 historical observations (182 cells) remain unchanged.",
-      "continuity_rule": "When weekly Russian-language, independent, and official sources are reviewed across all seven dimensions and show no threshold-crossing shift from the preceding week, retain the prior score as unchanged (Δ = 0.0) with an explicit indicator-specific rationale citing supporting evidence and counterevidence. Reserve NA and publication hold strictly for genuine source-collection or data-integrity failures. Ceiling indicators at 5.0 stay at 5.0 while acute strain persists; only sustained multi-week structural easing lowers them. Weekly increments of ±0.1–0.3 reflect corroborated directional shifts within a band; jumps ≥0.4 require verified threshold-crossing events.",
+      "continuity_rule": "When adequate weekly Russian-language, independent and official reporting has been reviewed for an indicator, an unchanged score may be retained only with an explicit indicator-specific continuity rationale that weighs supporting evidence, counterevidence and reporting gaps. Absence of a reported event is not proof of continuity. Hold numerical coding in the separate research lane whenever source gaps, conflicting evidence, an ambiguous anchor or data-integrity problems prevent a defensible judgment. Ceiling scores do not establish stability; retain or lower them only after reviewing current strain and evidence of easing. Fractional scores are analyst judgments within the ordinal bands, not measured precision; any change must be explained rather than inferred mechanically from article counts.",
       "anchors": {
         "elite_rupture": {
           "1.0": "Full apparent ruling-coalition cohesion; zero verified defections or institutional challenges.",
@@ -62,7 +62,8 @@
           "4.0": "Recurring multi-region refinery, utility, or cyber/administrative failures requiring emergency state intervention.",
           "5.0": "Chronic capacity impairment at scale ceiling: sustained multi-refinery damage, state fuel prioritization, winter utility fragility, and impaired statistical operations (e.g., delayed Rosstat releases) despite residual adaptation."
         }
-      }
+      },
+      "validation_note": "This is a prospective operational codebook, not a recovered historical rubric or independently calibrated measurement scale. The first prospective assessment retains the preceding values as an explicit continuity judgment; that does not validate the historical levels or establish exact comparability across the method boundary."
     }
   },
   "keys": [
