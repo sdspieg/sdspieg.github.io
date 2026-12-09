@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_sha256": "0f9b64d56b01d89d532164f670454f3a597f164037506ad8af8b05d5a84f4986",
+  "release_sha256": "7da988bc5a9f779f284ad7598c648e58e3d58d8300b9c2493fd7d17e67f50810",
   "files": {
     "assets/ccny_logo.svg": "62d9c7c8cdc62c18460cd29feefef873e36cb9005b7b97238c5913c0ecec860f",
     "assets/ccny_logo_white.svg": "b1735d40476b1af8961110b8458e3e223a73e38e1ab8840f7b37e08b200226b0",
@@ -14,9 +14,9 @@
     "data.js": "7e77698f64314ba10a2ed46beaf2ffbec494c507fc26df5892c28d1ba018a548",
     "evidence.js": "035b2c94ab47ed98987d6523c0401cb67fdac340c71406984680867e01628dd8",
     "house-frame.css": "e917de0c6688c5297a6a128c80566e5d2691eea2b50c637d54dffa2888df872a",
-    "index.html": "c5dbb92d52976bc2eaf6eb6eb9c9ec84b80f71f247d89c29f5bcbcd7d7a5c238",
-    "observatory.css": "41273de154883068ca382d9f6b8652b11e5235a77f5a8bdbf9dd0569c52428d5",
-    "observatory.js": "4ac546cd0199af7c24a7137adfc2c5cb5bf227ebfc2f73312bc7a82d5a6b227f"
+    "index.html": "120e1886ad0b913cabed102863c7add84c3e4294b390f8e7d1647ec49c31ede1",
+    "observatory.css": "49c380b0fc7c52a2dee6f5978c8c2ac94cc536cb655382a8bcb0cba96eb3f44a",
+    "observatory.js": "26772bcf5d822ae418c26c7e13e0c73d22b5bcd7b16905caddb83d0e54a1de0c"
   },
   "score_cells": 189,
   "historical_score_cells": 182,
