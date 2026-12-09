@@ -2313,7 +2313,50 @@
           "qualification": "English edition (AI-assisted/editor reviewed; Russian original not separately fetched). Kremlin spokesperson Peskov asserted economic resilience while acknowledging need to concentrate forces and resources. Official messaging is cohesion/counterevidence rhetoric, not independent proof of macro capacity.",
           "counterevidence": true
         }
-      ]
+      ],
+      "overview_findings": {
+        "thesis": "The latest assessment records sustained war-economy and coercive pressure, but no documented organized elite break or mass opposition mobilization in the reviewed reporting window.",
+        "items": [
+          {
+            "title": "Economic pressure persists, with some short-term relief.",
+            "text": "The enacted war budget, weak demand for fixed-rate government bonds and state fuel prioritization indicate continuing strain. Slower weekly inflation and lower planned borrowing temper claims of an immediate financing breakdown; budget plans are not realized fiscal results.",
+            "keys": [
+              "structural_stress",
+              "state_capacity_erosion"
+            ]
+          },
+          {
+            "title": "Preference for peace does not equal open regime rejection.",
+            "text": "Levada reported 68% favoring peace negotiations alongside 71% support for military actions. Price concerns remain widespread. These positions coexist, and the November fieldwork does not establish a new December political break.",
+            "keys": [
+              "public_dissatisfaction"
+            ]
+          },
+          {
+            "title": "Repression continues while recorded mobilization remains limited.",
+            "text": "New cases against journalists and experts, a refused rally and police intervention at a prisoner-letter gathering show continued coercion. Planned attendance and small solidarity events are not evidence of a realized mass protest wave.",
+            "keys": [
+              "coercive_securitization",
+              "mobilized_dissent"
+            ]
+          },
+          {
+            "title": "Formal elite coordination survives visible friction.",
+            "text": "Budget enactment is evidence of continued institutional coordination. Reporting on a senior banker’s family acquiring foreign citizenship describes an older hedging decision, rather than a verified current political defection.",
+            "keys": [
+              "elite_rupture",
+              "elite_divergence"
+            ]
+          },
+          {
+            "title": "State capacity is impaired, but adaptation continues.",
+            "text": "Delayed official statistics and fuel-supply prioritization expose operational strain. Reliance on surveys, continued inflation releases and active allocation policy also show residual governing capacity. The assessment does not establish systemic state breakdown.",
+            "keys": [
+              "state_capacity_erosion"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": {
