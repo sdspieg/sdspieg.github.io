@@ -2323,14 +2323,41 @@
             "keys": [
               "structural_stress",
               "state_capacity_erosion"
-            ]
+            ],
+            "headline": "Economic strain persists",
+            "takeaway": "Some short-term relief; no demonstrated financing breakdown.",
+            "visual": {
+              "kind": "history",
+              "keys": [
+                "structural_stress"
+              ]
+            }
           },
           {
             "title": "Preference for peace does not equal open regime rejection.",
             "text": "Levada reported 68% favoring peace negotiations alongside 71% support for military actions. Price concerns remain widespread. These positions coexist, and the November fieldwork does not establish a new December political break.",
             "keys": [
               "public_dissatisfaction"
-            ]
+            ],
+            "headline": "Peace preferences coexist with support for military action",
+            "takeaway": "These are different questions, not opposing shares.",
+            "visual": {
+              "kind": "poll",
+              "keys": [
+                "public_dissatisfaction"
+              ],
+              "values": [
+                {
+                  "label": "Favor peace negotiations",
+                  "value": 68
+                },
+                {
+                  "label": "Support military actions",
+                  "value": 71
+                }
+              ],
+              "note": "Levada · November fieldwork · separate questions; not mutually exclusive"
+            }
           },
           {
             "title": "Repression continues while recorded mobilization remains limited.",
@@ -2338,7 +2365,16 @@
             "keys": [
               "coercive_securitization",
               "mobilized_dissent"
-            ]
+            ],
+            "headline": "Coercion is high; mobilization stays limited",
+            "takeaway": "Repression cases do not establish a mass protest wave.",
+            "visual": {
+              "kind": "pair",
+              "keys": [
+                "coercive_securitization",
+                "mobilized_dissent"
+              ]
+            }
           },
           {
             "title": "Formal elite coordination survives visible friction.",
@@ -2346,16 +2382,34 @@
             "keys": [
               "elite_rupture",
               "elite_divergence"
-            ]
+            ],
+            "headline": "Elite friction has not become an open break",
+            "takeaway": "Formal coordination continues despite visible divergence.",
+            "visual": {
+              "kind": "pair",
+              "keys": [
+                "elite_divergence",
+                "elite_rupture"
+              ]
+            }
           },
           {
             "title": "State capacity is impaired, but adaptation continues.",
             "text": "Delayed official statistics and fuel-supply prioritization expose operational strain. Reliance on surveys, continued inflation releases and active allocation policy also show residual governing capacity. The assessment does not establish systemic state breakdown.",
             "keys": [
               "state_capacity_erosion"
-            ]
+            ],
+            "headline": "Capacity is strained; governing continues",
+            "takeaway": "Operational disruption coexists with adaptation.",
+            "visual": {
+              "kind": "history",
+              "keys": [
+                "state_capacity_erosion"
+              ]
+            }
           }
-        ]
+        ],
+        "headline": "Pressure remains high; an open political break is not documented."
       }
     }
   ],
