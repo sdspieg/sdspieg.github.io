@@ -2324,14 +2324,15 @@
               "structural_stress",
               "state_capacity_erosion"
             ],
-            "headline": "Economic strain persists",
+            "headline": "Structural-economic stress persists",
             "takeaway": "Some short-term relief; no demonstrated financing breakdown.",
             "visual": {
               "kind": "history",
               "keys": [
                 "structural_stress"
               ]
-            }
+            },
+            "why_it_matters": "Material strain can raise the cost of sustaining the war and governing; it becomes a different signal if financing or delivery begins to fail."
           },
           {
             "title": "Preference for peace does not equal open regime rejection.",
@@ -2357,7 +2358,8 @@
                 }
               ],
               "note": "Levada · November fieldwork · separate questions; not mutually exclusive"
-            }
+            },
+            "why_it_matters": "Wanting negotiations can coexist with support for the armed forces. Peace preferences alone do not demonstrate rejection of the leadership."
           },
           {
             "title": "Repression continues while recorded mobilization remains limited.",
@@ -2366,7 +2368,7 @@
               "coercive_securitization",
               "mobilized_dissent"
             ],
-            "headline": "Coercion is high; mobilization stays limited",
+            "headline": "Coercive securitization is high; mobilized dissent stays limited",
             "takeaway": "Repression cases do not establish a mass protest wave.",
             "visual": {
               "kind": "pair",
@@ -2374,7 +2376,8 @@
                 "coercive_securitization",
                 "mobilized_dissent"
               ]
-            }
+            },
+            "why_it_matters": "The distinction helps assess whether pressure is producing organized opposition or being contained through coercion."
           },
           {
             "title": "Formal elite coordination survives visible friction.",
@@ -2383,7 +2386,7 @@
               "elite_rupture",
               "elite_divergence"
             ],
-            "headline": "Elite friction has not become an open break",
+            "headline": "Elite divergence has not become elite rupture",
             "takeaway": "Formal coordination continues despite visible divergence.",
             "visual": {
               "kind": "pair",
@@ -2391,7 +2394,8 @@
                 "elite_divergence",
                 "elite_rupture"
               ]
-            }
+            },
+            "why_it_matters": "Elite disagreement becomes more consequential for regime continuity when insiders defect or coordinate an open challenge."
           },
           {
             "title": "State capacity is impaired, but adaptation continues.",
@@ -2399,14 +2403,15 @@
             "keys": [
               "state_capacity_erosion"
             ],
-            "headline": "Capacity is strained; governing continues",
+            "headline": "State-capacity erosion coexists with adaptation",
             "takeaway": "Operational disruption coexists with adaptation.",
             "visual": {
               "kind": "history",
               "keys": [
                 "state_capacity_erosion"
               ]
-            }
+            },
+            "why_it_matters": "Strained capacity matters for implementation and service delivery; continuing adaptation helps explain how governing persists under pressure."
           }
         ],
         "headline": "Pressure remains high; an open political break is not documented."
@@ -9938,7 +9943,682 @@
     },
     "mediazona_url": "https://200.zona.media/",
     "rosstat_url": "https://rosstat-leaks.com/",
-    "rosstat_limit": "Archived public aggregates retrieved 10 November; underlying leaked civil-registry completeness and definitions are not independently verified. Different API views have different denominators. Never add this series to the overlapping named-death roster. Age/geographic fields of the named roster are withheld due to the earlier audit defects. No supplementary value changes the seven historical scores."
+    "rosstat_limit": "Archived public aggregates retrieved 10 November; underlying leaked civil-registry completeness and definitions are not independently verified. Different API views have different denominators. Never add this series to the overlapping named-death roster. Age/geographic fields of the named roster are withheld due to the earlier audit defects. No supplementary value changes the seven historical scores.",
+    "levada_attitudes": {
+      "publication_date": "2026-12-01",
+      "latest_fieldwork": "2026-11-17 through 2026-11-25",
+      "source_url": "https://www.levada.ru/2026/12/01/konflikt-s-ukrainoi-v-noyabre-2026-goda/",
+      "retrieved_at": "2026-12-09T01:10:42.009954+00:00",
+      "history_method": "Every displayed monthly bar transcribed from the two source charts; history sums the labeled definitely and rather positive response categories. Rounded component sums can differ from the publisher’s combined headline or line chart. No missing month was interpolated.",
+      "source_discrepancy": "The November military-support line graphic ends at 70%, while the release text reports 71% and its response-category bar shows 39% + 32%. The current display follows the release text; the history follows the labeled bar categories.",
+      "comparability": "Separate survey questions, not mutually exclusive shares or an individual-level cross-tab. The first military-support observation (February 2022) was a telephone survey of 1,000 respondents; later source methods and response pressures constrain comparison. January 2023 is absent from the peace-preference source chart.",
+      "series": [
+        {
+          "id": "peace",
+          "label": "Favor peace negotiations",
+          "source_chart_url": "https://www.levada.ru/cp/wp-content/uploads/2026/12/5.Peregovory_dinamika-2048x1162.png",
+          "source_chart_sha256": "ae064e9cd91be24d27b2c6de77f59c63a44ffad320b729b8a4b24672f9a4168a",
+          "points": [
+            {
+              "month": "2022-09",
+              "definitely": 21,
+              "rather": 27,
+              "value": 48
+            },
+            {
+              "month": "2022-10",
+              "definitely": 26,
+              "rather": 31,
+              "value": 57
+            },
+            {
+              "month": "2022-11",
+              "definitely": 22,
+              "rather": 31,
+              "value": 53
+            },
+            {
+              "month": "2022-12",
+              "definitely": 21,
+              "rather": 29,
+              "value": 50
+            },
+            {
+              "month": "2023-02",
+              "definitely": 21,
+              "rather": 29,
+              "value": 50
+            },
+            {
+              "month": "2023-03",
+              "definitely": 19,
+              "rather": 29,
+              "value": 48
+            },
+            {
+              "month": "2023-04",
+              "definitely": 23,
+              "rather": 28,
+              "value": 51
+            },
+            {
+              "month": "2023-05",
+              "definitely": 17,
+              "rather": 28,
+              "value": 45
+            },
+            {
+              "month": "2023-06",
+              "definitely": 23,
+              "rather": 30,
+              "value": 53
+            },
+            {
+              "month": "2023-07",
+              "definitely": 24,
+              "rather": 27,
+              "value": 51
+            },
+            {
+              "month": "2023-08",
+              "definitely": 23,
+              "rather": 27,
+              "value": 50
+            },
+            {
+              "month": "2023-09",
+              "definitely": 23,
+              "rather": 28,
+              "value": 51
+            },
+            {
+              "month": "2023-10",
+              "definitely": 24,
+              "rather": 32,
+              "value": 56
+            },
+            {
+              "month": "2023-11",
+              "definitely": 24,
+              "rather": 33,
+              "value": 57
+            },
+            {
+              "month": "2023-12",
+              "definitely": 22,
+              "rather": 31,
+              "value": 53
+            },
+            {
+              "month": "2024-01",
+              "definitely": 21,
+              "rather": 31,
+              "value": 52
+            },
+            {
+              "month": "2024-02",
+              "definitely": 23,
+              "rather": 29,
+              "value": 52
+            },
+            {
+              "month": "2024-03",
+              "definitely": 22,
+              "rather": 26,
+              "value": 48
+            },
+            {
+              "month": "2024-04",
+              "definitely": 22,
+              "rather": 29,
+              "value": 51
+            },
+            {
+              "month": "2024-05",
+              "definitely": 20,
+              "rather": 30,
+              "value": 50
+            },
+            {
+              "month": "2024-06",
+              "definitely": 24,
+              "rather": 34,
+              "value": 58
+            },
+            {
+              "month": "2024-07",
+              "definitely": 26,
+              "rather": 32,
+              "value": 58
+            },
+            {
+              "month": "2024-08",
+              "definitely": 23,
+              "rather": 27,
+              "value": 50
+            },
+            {
+              "month": "2024-09",
+              "definitely": 24,
+              "rather": 30,
+              "value": 54
+            },
+            {
+              "month": "2024-10",
+              "definitely": 24,
+              "rather": 31,
+              "value": 55
+            },
+            {
+              "month": "2024-11",
+              "definitely": 23,
+              "rather": 34,
+              "value": 57
+            },
+            {
+              "month": "2024-12",
+              "definitely": 24,
+              "rather": 30,
+              "value": 54
+            },
+            {
+              "month": "2025-01",
+              "definitely": 25,
+              "rather": 36,
+              "value": 61
+            },
+            {
+              "month": "2025-02",
+              "definitely": 26,
+              "rather": 33,
+              "value": 59
+            },
+            {
+              "month": "2025-03",
+              "definitely": 27,
+              "rather": 31,
+              "value": 58
+            },
+            {
+              "month": "2025-04",
+              "definitely": 30,
+              "rather": 31,
+              "value": 61
+            },
+            {
+              "month": "2025-05",
+              "definitely": 30,
+              "rather": 34,
+              "value": 64
+            },
+            {
+              "month": "2025-06",
+              "definitely": 31,
+              "rather": 33,
+              "value": 64
+            },
+            {
+              "month": "2025-07",
+              "definitely": 31,
+              "rather": 32,
+              "value": 63
+            },
+            {
+              "month": "2025-08",
+              "definitely": 34,
+              "rather": 32,
+              "value": 66
+            },
+            {
+              "month": "2025-09",
+              "definitely": 31,
+              "rather": 31,
+              "value": 62
+            },
+            {
+              "month": "2025-10",
+              "definitely": 30,
+              "rather": 31,
+              "value": 61
+            },
+            {
+              "month": "2025-11",
+              "definitely": 34,
+              "rather": 31,
+              "value": 65
+            },
+            {
+              "month": "2025-12",
+              "definitely": 35,
+              "rather": 32,
+              "value": 67
+            },
+            {
+              "month": "2026-01",
+              "definitely": 30,
+              "rather": 31,
+              "value": 61
+            },
+            {
+              "month": "2026-02",
+              "definitely": 36,
+              "rather": 31,
+              "value": 67
+            },
+            {
+              "month": "2026-03",
+              "definitely": 32,
+              "rather": 32,
+              "value": 64
+            },
+            {
+              "month": "2026-04",
+              "definitely": 33,
+              "rather": 29,
+              "value": 62
+            },
+            {
+              "month": "2026-05",
+              "definitely": 31,
+              "rather": 29,
+              "value": 60
+            },
+            {
+              "month": "2026-06",
+              "definitely": 33,
+              "rather": 31,
+              "value": 64
+            },
+            {
+              "month": "2026-07",
+              "definitely": 31,
+              "rather": 31,
+              "value": 62
+            },
+            {
+              "month": "2026-08",
+              "definitely": 31,
+              "rather": 27,
+              "value": 58
+            },
+            {
+              "month": "2026-09",
+              "definitely": 36,
+              "rather": 28,
+              "value": 64
+            },
+            {
+              "month": "2026-10",
+              "definitely": 35,
+              "rather": 30,
+              "value": 65
+            },
+            {
+              "month": "2026-11",
+              "definitely": 38,
+              "rather": 30,
+              "value": 68
+            }
+          ]
+        },
+        {
+          "id": "military",
+          "label": "Support military actions",
+          "source_chart_url": "https://www.levada.ru/cp/wp-content/uploads/2026/12/3.Podderzhka_dinamika-2048x1120.png",
+          "source_chart_sha256": "736ced90c325c14675a179f06df64bbe0638e37a82a3f4180871ee97136f4520",
+          "points": [
+            {
+              "month": "2022-02",
+              "definitely": 48,
+              "rather": 20,
+              "value": 68
+            },
+            {
+              "month": "2022-03",
+              "definitely": 52,
+              "rather": 28,
+              "value": 80
+            },
+            {
+              "month": "2022-04",
+              "definitely": 45,
+              "rather": 29,
+              "value": 74
+            },
+            {
+              "month": "2022-05",
+              "definitely": 47,
+              "rather": 30,
+              "value": 77
+            },
+            {
+              "month": "2022-06",
+              "definitely": 47,
+              "rather": 28,
+              "value": 75
+            },
+            {
+              "month": "2022-07",
+              "definitely": 48,
+              "rather": 28,
+              "value": 76
+            },
+            {
+              "month": "2022-08",
+              "definitely": 46,
+              "rather": 30,
+              "value": 76
+            },
+            {
+              "month": "2022-09",
+              "definitely": 44,
+              "rather": 28,
+              "value": 72
+            },
+            {
+              "month": "2022-10",
+              "definitely": 44,
+              "rather": 29,
+              "value": 73
+            },
+            {
+              "month": "2022-11",
+              "definitely": 42,
+              "rather": 32,
+              "value": 74
+            },
+            {
+              "month": "2022-12",
+              "definitely": 41,
+              "rather": 30,
+              "value": 71
+            },
+            {
+              "month": "2023-01",
+              "definitely": 45,
+              "rather": 30,
+              "value": 75
+            },
+            {
+              "month": "2023-02",
+              "definitely": 48,
+              "rather": 29,
+              "value": 77
+            },
+            {
+              "month": "2023-03",
+              "definitely": 41,
+              "rather": 31,
+              "value": 72
+            },
+            {
+              "month": "2023-04",
+              "definitely": 43,
+              "rather": 32,
+              "value": 75
+            },
+            {
+              "month": "2023-05",
+              "definitely": 43,
+              "rather": 33,
+              "value": 76
+            },
+            {
+              "month": "2023-06",
+              "definitely": 40,
+              "rather": 33,
+              "value": 73
+            },
+            {
+              "month": "2023-07",
+              "definitely": 45,
+              "rather": 30,
+              "value": 75
+            },
+            {
+              "month": "2023-08",
+              "definitely": 38,
+              "rather": 32,
+              "value": 70
+            },
+            {
+              "month": "2023-09",
+              "definitely": 41,
+              "rather": 32,
+              "value": 73
+            },
+            {
+              "month": "2023-10",
+              "definitely": 45,
+              "rather": 31,
+              "value": 76
+            },
+            {
+              "month": "2023-11",
+              "definitely": 39,
+              "rather": 35,
+              "value": 74
+            },
+            {
+              "month": "2023-12",
+              "definitely": 45,
+              "rather": 31,
+              "value": 76
+            },
+            {
+              "month": "2024-01",
+              "definitely": 42,
+              "rather": 35,
+              "value": 77
+            },
+            {
+              "month": "2024-02",
+              "definitely": 46,
+              "rather": 30,
+              "value": 76
+            },
+            {
+              "month": "2024-03",
+              "definitely": 48,
+              "rather": 28,
+              "value": 76
+            },
+            {
+              "month": "2024-04",
+              "definitely": 45,
+              "rather": 30,
+              "value": 75
+            },
+            {
+              "month": "2024-05",
+              "definitely": 48,
+              "rather": 31,
+              "value": 79
+            },
+            {
+              "month": "2024-06",
+              "definitely": 44,
+              "rather": 33,
+              "value": 77
+            },
+            {
+              "month": "2024-07",
+              "definitely": 44,
+              "rather": 35,
+              "value": 79
+            },
+            {
+              "month": "2024-08",
+              "definitely": 43,
+              "rather": 30,
+              "value": 73
+            },
+            {
+              "month": "2024-09",
+              "definitely": 46,
+              "rather": 31,
+              "value": 77
+            },
+            {
+              "month": "2024-10",
+              "definitely": 45,
+              "rather": 33,
+              "value": 78
+            },
+            {
+              "month": "2024-11",
+              "definitely": 44,
+              "rather": 31,
+              "value": 75
+            },
+            {
+              "month": "2024-12",
+              "definitely": 45,
+              "rather": 35,
+              "value": 80
+            },
+            {
+              "month": "2025-01",
+              "definitely": 43,
+              "rather": 32,
+              "value": 75
+            },
+            {
+              "month": "2025-02",
+              "definitely": 48,
+              "rather": 32,
+              "value": 80
+            },
+            {
+              "month": "2025-03",
+              "definitely": 49,
+              "rather": 30,
+              "value": 79
+            },
+            {
+              "month": "2025-04",
+              "definitely": 43,
+              "rather": 32,
+              "value": 75
+            },
+            {
+              "month": "2025-05",
+              "definitely": 47,
+              "rather": 33,
+              "value": 80
+            },
+            {
+              "month": "2025-06",
+              "definitely": 42,
+              "rather": 32,
+              "value": 74
+            },
+            {
+              "month": "2025-07",
+              "definitely": 46,
+              "rather": 32,
+              "value": 78
+            },
+            {
+              "month": "2025-08",
+              "definitely": 47,
+              "rather": 31,
+              "value": 78
+            },
+            {
+              "month": "2025-09",
+              "definitely": 48,
+              "rather": 30,
+              "value": 78
+            },
+            {
+              "month": "2025-10",
+              "definitely": 43,
+              "rather": 31,
+              "value": 74
+            },
+            {
+              "month": "2025-11",
+              "definitely": 42,
+              "rather": 32,
+              "value": 74
+            },
+            {
+              "month": "2025-12",
+              "definitely": 42,
+              "rather": 31,
+              "value": 73
+            },
+            {
+              "month": "2026-01",
+              "definitely": 43,
+              "rather": 33,
+              "value": 76
+            },
+            {
+              "month": "2026-02",
+              "definitely": 40,
+              "rather": 32,
+              "value": 72
+            },
+            {
+              "month": "2026-03",
+              "definitely": 40,
+              "rather": 32,
+              "value": 72
+            },
+            {
+              "month": "2026-04",
+              "definitely": 38,
+              "rather": 31,
+              "value": 69
+            },
+            {
+              "month": "2026-05",
+              "definitely": 42,
+              "rather": 32,
+              "value": 74
+            },
+            {
+              "month": "2026-06",
+              "definitely": 35,
+              "rather": 32,
+              "value": 67
+            },
+            {
+              "month": "2026-07",
+              "definitely": 34,
+              "rather": 32,
+              "value": 66
+            },
+            {
+              "month": "2026-08",
+              "definitely": 37,
+              "rather": 31,
+              "value": 68
+            },
+            {
+              "month": "2026-09",
+              "definitely": 40,
+              "rather": 30,
+              "value": 70
+            },
+            {
+              "month": "2026-10",
+              "definitely": 39,
+              "rather": 30,
+              "value": 69
+            },
+            {
+              "month": "2026-11",
+              "definitely": 39,
+              "rather": 32,
+              "value": 71
+            }
+          ]
+        }
+      ]
+    }
   },
   "original_weekly_evidence": {
     "2026-10-09": {
