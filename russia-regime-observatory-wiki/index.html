@@ -1,0 +1,178 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Russia Regime Observatory | Project substance</title><style id="house-frame-css">
+/* RuBase house frame: palette tokens and banner from rubase-sunburst-template (App.css, RuBaseHeader.css); standard = RUBASE_WEB_STANDARD.md H1b, H2, H4, H5.
+   The banner stays navy in both themes (the logos are white-on-navy marks). Text of every control is a <p>, so the review layer can take comments on it. */
+:root,:root[data-theme="dark"]{--bg:#0d1f3c;--db:#1a3761;--gold:#dbad50;--lb:#82a0bc;--wh:#e8edf3;--r:8px;--rb-header-h:82px;
+ --edge:rgba(255,255,255,.16);--a:#6fd6cd;--a-bg:#17413f;--b:#f0c158;--b-bg:#4a3a0e;--c:#b5c2ce;--c-bg:#2b3944;--mark:#6b5a14}
+:root[data-theme="light"]{--bg:#f5f2ea;--db:#ffffff;--gold:#9c6c15;--lb:#4a5a72;--wh:#101a2b;--edge:rgba(16,26,43,.18);
+ --a:#0d6b6b;--a-bg:#d7efec;--b:#8a5d00;--b-bg:#faecc4;--c:#4b5968;--c-bg:#e1e6eb;--mark:#ffe58a}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f2ea;--db:#ffffff;--gold:#9c6c15;--lb:#4a5a72;--wh:#101a2b;--edge:rgba(16,26,43,.18);
+ --a:#0d6b6b;--a-bg:#d7efec;--b:#8a5d00;--b-bg:#faecc4;--c:#4b5968;--c-bg:#e1e6eb;--mark:#ffe58a}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,sans-serif;background:var(--bg);color:var(--wh);font-size:15px;line-height:1.55}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* ---- banner (RuBaseHeader.css) ---- */
+.rb-header{background:#1a3761;min-height:var(--rb-header-h);padding:0 2rem;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:1rem;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.25);color:#e8edf3}
+.rb-leftwrap{display:flex;align-items:center;gap:1.25rem;justify-self:start;min-width:0}
+.rb-logo-group{display:flex;align-items:center;gap:1.25rem;min-width:0}.rb-logo-right{justify-self:end}
+.rb-logo-group a{display:flex;align-items:center}
+.rb-logo{height:40px;width:auto;max-width:150px;flex-shrink:0;object-fit:contain}
+.rb-logo.logo-hcss,.rb-logo.logo-ccny{filter:brightness(0) invert(1)}.rb-logo.logo-ccny{height:36px}.rb-logo.logo-clas-mark{height:44px;max-width:24px}.rb-logo.logo-gt{height:40px}
+.rb-nav{display:flex;align-items:center;gap:.25rem}
+.rb-nav-btn{display:inline-flex;align-items:center;justify-content:center;height:28px;min-width:26px;padding:0 .55rem;background:transparent;border:1px solid #dbad50;border-radius:6px;color:#dbad50;font-weight:700;font-size:.78rem;line-height:1;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
+.rb-nav-btn:hover{background:#dbad50;color:#1a3761}
+.rb-title{justify-self:center;text-align:center;color:#e8edf3;width:min(26rem,24vw);min-width:0;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:.12rem}
+.rb-title-main{font-size:1.25rem;font-weight:700;letter-spacing:.5px;line-height:1.05;white-space:nowrap}
+.rb-subtitle{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;color:#82a0bc;font-size:.76rem;font-weight:400;line-height:1.15}
+@media(max-width:1366px){.rb-logo-group{gap:.85rem}.rb-logo{height:36px}.rb-logo.logo-ccny{height:32px}.rb-logo.logo-clas-mark{height:40px;max-width:20px}.rb-title-main{font-size:1.18rem}}
+@media(max-width:900px){:root{--rb-header-h:92px}.rb-header{padding:0 1rem;gap:.6rem}.rb-title{width:min(28rem,38vw)}.rb-title-main{font-size:1.05rem;letter-spacing:.25px}.rb-subtitle{font-size:.68rem}}
+@media(max-width:760px){.rb-header{grid-template-columns:1fr;height:auto;padding:.75rem 1rem;position:static}.rb-leftwrap,.rb-logo-group,.rb-title{justify-self:center}.rb-leftwrap,.rb-logo-group{flex-wrap:wrap;justify-content:center}}
+
+/* ---- control bar, sticky under the banner ---- */
+.ctl{position:sticky;top:var(--rb-header-h);z-index:90;background:var(--bg);border-bottom:1px solid var(--edge)}
+@media(max-width:760px){.ctl{top:0}}
+.ctlrow{max-width:1400px;margin:0 auto;padding:.55rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem}
+.ctlrow p{margin:0}
+.who,.prog{font-size:.85rem;color:var(--lb)}.who b{color:var(--wh)}
+.grow{flex:1}
+.corpus-btn{font-size:.78rem;font-weight:600;padding:.3rem .9rem;border-radius:14px;border:1.5px solid var(--edge);background:none;color:var(--lb);cursor:pointer;transition:all .14s;user-select:none;display:inline-block}
+.corpus-btn p{margin:0}.corpus-btn:hover{border-color:var(--gold);color:var(--wh)}
+.corpus-btn.active{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.jump{display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:var(--lb)}.jump p{margin:0}
+.jump input{width:4.2rem;background:var(--db);color:var(--wh);border:1px solid var(--edge);border-radius:4px;padding:.25rem .4rem;font:inherit;font-size:.8rem}
+.pbar{height:3px;background:var(--edge)}.pbar i{display:block;height:100%;width:0;background:var(--gold);transition:width .25s}
+
+/* ---- page ---- */
+main{max-width:1400px;margin:0 auto;padding:.9rem 1.5rem 5rem}
+.panel{background:var(--db);border:1px solid var(--edge);border-radius:var(--r);padding:1rem 1.25rem;margin-bottom:.9rem}
+.panel h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.8px;color:var(--gold);margin-bottom:.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:5px}
+.g{border:1px solid var(--edge);background:var(--bg);color:var(--wh);border-radius:5px;padding:.3rem 0;font-size:.78rem;cursor:pointer;text-align:center;font-variant-numeric:tabular-nums}
+.g p{margin:0}.g.A{background:var(--a-bg);color:var(--a);border-color:var(--a)}.g.B{background:var(--b-bg);color:var(--b);border-color:var(--b)}.g.C{background:var(--c-bg);color:var(--c);border-color:var(--c)}.g.cur{outline:3px solid var(--gold)}
+.sum{font-size:.78rem;color:var(--lb);margin-top:.6rem;font-variant-numeric:tabular-nums}
+.meta{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.75rem;color:var(--lb);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}.meta p{margin:0}
+.card{background:var(--db);border:1px solid var(--edge);border-radius:var(--r);padding:1.1rem 1.4rem;margin-bottom:.9rem}
+.passage{font:1.18rem/1.6 Georgia,"Times New Roman",serif;white-space:pre-wrap;overflow-wrap:anywhere;max-width:72ch}
+.passage .ctx{color:var(--lb)}
+mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:2px}
+.hint{font-size:.78rem;color:var(--lb);margin:.5rem 0 0}
+.scr{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-bottom:.9rem}
+.s{background:var(--db);border:1px solid var(--edge);border-radius:var(--r);padding:.8rem 1rem;min-width:0}
+.s h3{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--lb);font-weight:700;margin-bottom:.4rem}
+.chip{display:inline-block;min-width:26px;text-align:center;font-weight:700;border-radius:5px;padding:1px 8px}.chip.A{background:var(--a-bg);color:var(--a)}.chip.B{background:var(--b-bg);color:var(--b)}.chip.C{background:var(--c-bg);color:var(--c)}
+.s p{font-size:.9rem;overflow-wrap:anywhere}.s p.chiprow{margin:0 0 .4rem}
+.decide{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-bottom:.6rem}
+.dbtn{border:2px solid var(--edge);background:var(--db);color:var(--wh);border-radius:10px;padding:.8rem .5rem;cursor:pointer;text-align:center;min-height:84px}
+.dbtn p{margin:0}.dbtn .dl b{display:block;font-size:1.6rem;line-height:1.1}.dbtn .dd{font-size:.78rem;color:var(--lb);margin-top:.25rem}
+.dbtn:hover{border-color:var(--gold)}.dbtn.on.A{border-color:var(--a);background:var(--a-bg)}.dbtn.on.B{border-color:var(--b);background:var(--b-bg)}.dbtn.on.C{border-color:var(--c);background:var(--c-bg)}
+.adv{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;border-left:4px solid var(--gold);background:rgba(219,173,80,.08);border-radius:var(--r);padding:.5rem .9rem;margin-bottom:.6rem;font-size:.85rem}
+.adv p{margin:0}.adv .bar{flex-basis:100%;height:3px;background:var(--edge);border-radius:2px;overflow:hidden}.adv .bar i{display:block;height:100%;background:var(--gold);width:100%;transform-origin:left;animation:shrink var(--adv,1.8s) linear forwards}
+@keyframes shrink{to{transform:scaleX(0)}}
+textarea{width:100%;min-height:64px;resize:vertical;border:1px solid var(--edge);border-radius:var(--r);background:var(--db);color:var(--wh);font:inherit;padding:.6rem;margin-bottom:.7rem}
+.nav{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:.9rem}.nav p{margin:0;font-size:.78rem;color:var(--lb)}
+.btn{border:1px solid var(--edge);background:var(--db);color:var(--wh);border-radius:var(--r);padding:.5rem 1rem;cursor:pointer;font-weight:600;user-select:none}.btn p{margin:0;color:inherit;font-size:.9rem}
+.btn.p{background:var(--gold);color:var(--bg);border-color:var(--gold)}.btn[aria-disabled=true]{opacity:.45;cursor:default}
+.defs{border:1px solid var(--edge);border-radius:var(--r);padding:.6rem 1rem;background:var(--db)}.defs summary{cursor:pointer;font-weight:600}.defs summary p{display:inline;margin:0}
+.defs p{margin:.5rem 0;font-size:.88rem;color:var(--lb)}.defs b{color:var(--wh)}
+.who input{background:var(--db);border:1px solid var(--edge);color:var(--wh);border-radius:6px;padding:.2rem .5rem;font:inherit;width:9rem}
+@media(max-width:760px){.scr{grid-template-columns:1fr}main{padding:.7rem 1rem 5rem}.ctlrow{padding:.5rem 1rem}}
+</style><style>:root{--bg:#0d1f3c;--darkblue:#1a3761;--gold:#dbad50;--lightblue:#82a0bc;--white:#e8edf3;--line:#496587;--soft:#bfd0e1}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.6 Inter,system-ui,sans-serif}.page{max-width:1580px;margin:auto;padding:24px}a{color:var(--gold);overflow-wrap:anywhere}button,select,input{font:inherit}button{background:var(--darkblue);border:1px solid var(--gold);color:var(--white);padding:9px 14px;border-radius:8px;cursor:pointer}button:hover,button:focus-visible{background:#284c78;outline:2px solid var(--white);outline-offset:2px}.tabs button[aria-selected=true]{background:var(--gold);color:var(--bg);font-weight:750}select{background:var(--bg);color:var(--white);border:1px solid var(--lightblue);padding:7px;border-radius:4px;max-width:100%}.brand{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;border-bottom:2px solid var(--gold);padding-bottom:18px}.brand img{display:block;max-height:44px;max-width:110px;width:auto;height:44px;object-fit:contain}.brand .carnegie{filter:brightness(0) invert(1);max-width:135px}.producers,.funders{display:flex;gap:18px;align-items:center}.funders{justify-content:flex-end}.home{font-weight:750;text-decoration:none;text-align:center}h1{font-size:clamp(27px,3vw,40px);line-height:1.2;margin:26px 0 10px;letter-spacing:-.025em}h2{font-size:25px;line-height:1.3}h3{font-size:19px;line-height:1.4;margin:0 0 14px}h4{font-size:16px;color:var(--gold);margin-bottom:6px}.subtitle{color:var(--soft);max-width:80rem}.notice{border-left:3px solid var(--gold);padding:8px 15px;background:var(--darkblue)}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.panel,.card{background:var(--darkblue);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px;min-width:0}.controls{display:flex;gap:15px;align-items:center;flex-wrap:wrap}.controls label{display:flex;gap:7px;align-items:center}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.card{margin-bottom:18px}.card .value{font-size:30px;font-weight:800;line-height:1.3}.card .label,.muted{color:var(--soft)}.card .label{font-size:12px;font-weight:700;text-transform:uppercase}.card p{font-size:12px;margin:7px 0 0;color:var(--soft)}.plot{height:380px;width:100%}.figure.full{grid-column:1/-1}.figure details{font-size:14px}.figure summary{color:var(--gold);font-weight:650;cursor:pointer}.figure details p{margin:10px 0}.figure-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}.figure-tools select{flex:1;min-width:100px;max-width:100%}.data-list{max-height:430px;overflow:auto}.data-list button{font-size:13px;padding:5px 9px}.table-scroll{overflow:auto;max-width:100%}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--gold);background:var(--darkblue)}.table-scroll th{position:sticky;top:0;z-index:1}td button{white-space:nowrap;padding:5px 9px}summary{cursor:pointer}dialog{width:min(1080px,94vw);max-height:90vh;overflow:auto;background:var(--bg);color:var(--white);border:2px solid var(--gold);border-radius:12px;padding:22px}dialog::backdrop{background:rgba(13,31,60,.86)}dialog form{position:sticky;top:0;text-align:right;z-index:3;pointer-events:none}dialog .close{pointer-events:auto;box-shadow:0 2px 8px var(--bg)}.source{border-top:1px solid var(--line);padding:16px 0}.source p{margin:7px 0}.source blockquote{border-left:3px solid var(--gold);margin:12px 0;padding:7px 14px;background:var(--bg)}.gap{color:#ffd59e}.tag{border:1px solid var(--lightblue);border-radius:4px;padding:2px 6px;display:inline-block;font-size:12px;margin-right:7px}.archived-analysis{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 system-ui}.formula{overflow-wrap:anywhere}.failed{color:#ffbec8}footer{margin-top:24px}footer p{font-size:13px;color:var(--soft)}.plot-scroll{overflow-x:auto}.point-count{font-size:12px;color:var(--soft)}@media(max-width:1100px){.brand{grid-template-columns:1fr 1fr}.home{grid-row:2;grid-column:1/-1}.brand img{height:38px;max-height:38px;max-width:85px}.brand .carnegie{max-width:110px}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:1fr}}@media(max-width:600px){.page{padding:12px}.brand{gap:12px}.producers,.funders{gap:10px}.brand img{height:30px;max-width:60px}.brand .carnegie{max-width:78px}.home{font-size:13px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card .value{font-size:26px}.panel{padding:12px}.controls{align-items:stretch}.controls label{width:100%;justify-content:space-between}.controls label select{width:65%}.tabs{gap:6px}.tabs button{font-size:13px;padding:8px 11px}.plot{height:370px}.plot.wide{min-width:600px}.figure-tools{align-items:stretch}.figure-tools select{width:100%;flex-basis:100%}dialog{padding:12px;width:96vw}h2{font-size:22px}.table-scroll{font-size:12px}}
+
+/* Analytical layouts above extend the canonical house frame. */
+main{max-width:none;margin:0;padding:0}.panel h2{font-size:25px;line-height:1.3;text-transform:none;letter-spacing:normal;color:var(--white);margin:0 0 16px}p{margin:12px 0}ul,ol{padding-left:24px}.rb-header{border-bottom:2px solid var(--gold)}.rb-title .rb-nav-btn{margin-top:5px}.rb-logo-group .rb-logo:not(.logo-ccny):not(.logo-clas-mark){max-width:72px}.rb-title-main{white-space:normal}@media(max-width:760px){.rb-header{gap:10px}.rb-logo-group.rb-logo-right{justify-self:center}.panel h2{font-size:22px}}
+
+@media(min-width:761px){[id]{scroll-margin-top:calc(var(--rb-header-h) + 12px)}}
+
+.index-definitions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.index-definitions article{min-width:0}.index-definitions summary,.overview-findings summary{font-weight:650;cursor:pointer}.index-definitions li{margin:6px 0}.finding-thesis{font-size:18px;line-height:1.6}.finding-list{list-style:none;padding:0}.finding-list>li{padding:18px 0;border-bottom:1px solid var(--line)}.finding-list>li:first-child{padding-top:8px}.finding-list h3{margin-bottom:6px}.finding-list button{max-width:100%;white-space:normal;text-align:left}.overview-findings>details{margin-top:18px}@media(max-width:760px){.index-definitions{grid-template-columns:1fr;gap:24px}.finding-thesis{font-size:17px}}
+
+[hidden]{display:none!important}.subtabs{margin-top:-10px}.subtabs button{padding:6px 11px;font-size:14px}#chartFilters>summary,#assessmentDetails>summary{cursor:pointer;font-weight:650}#chartFilters .controls{margin-top:16px}#assessmentDetails{margin-bottom:22px}#primaryTabs{margin:18px 0}
+
+.cards{margin-bottom:20px}.card{border-top:3px solid var(--gold)}.card .label{font-size:14px;text-transform:none;line-height:1.5}.card .label a{color:inherit;text-decoration:none}.indicator-help{position:relative;display:inline}.indicator-help>a{color:inherit;text-decoration:none}.help-mark{font-size:.8em}.indicator-tooltip{display:none;position:absolute;left:0;top:100%;z-index:20;width:240px;max-width:70vw;padding:10px 12px;background:var(--bg);color:var(--white);border:1px solid var(--gold);border-radius:6px;font-size:14px;font-weight:400;line-height:1.5;text-transform:none}.indicator-help:hover>.indicator-tooltip,.indicator-help:focus-within>.indicator-tooltip{display:block}.indicator-definition{border-top:1px solid var(--line);padding:20px 0}.indicator-definition h3{margin-bottom:8px}.card:last-child .indicator-tooltip{left:auto;right:0}@media(max-width:600px){.card:nth-child(even) .indicator-tooltip{left:auto;right:0}}
+
+.indicator-tooltip{position:fixed;pointer-events:none}.card:last-child .indicator-tooltip,.card:nth-child(even) .indicator-tooltip{right:auto}
+
+.supporting-definitions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid var(--line);margin-top:22px;padding-top:22px}@media(max-width:760px){.supporting-definitions{grid-template-columns:1fr;gap:18px}}
+
+.finding-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.finding-list>li,.finding-list>li:first-child{min-width:0;padding:20px 0;border-top:1px solid var(--line);border-bottom:0}.finding-list>li:last-child{grid-column:1/-1;max-width:760px;width:100%;justify-self:center}.finding-list h3{font-size:23px;line-height:1.3;margin:0 0 18px}.finding-thesis{font-size:26px;max-width:1000px;line-height:1.4}.finding-visual{margin:0 0 12px}.finding-visual svg{width:100%;height:auto;display:block}.finding-visual figcaption{font-size:12px;color:var(--soft);line-height:1.5}.finding-takeaway{font-size:18px;font-weight:650}.finding-list>li>details{margin:14px 0}.finding-list>li>button{font-size:13px;padding:7px 10px}.overview-findings>p.muted{font-size:12px}@media(max-width:760px){.finding-list{grid-template-columns:1fr;gap:4px}.finding-list>li:last-child{grid-column:auto;max-width:none}.finding-list h3{font-size:22px}.finding-thesis{font-size:23px}.finding-takeaway{font-size:17px}.finding-visual{overflow-x:auto}.finding-visual svg{min-width:480px}.finding-visual figcaption{font-size:12px}}
+
+.rb-header h1.rb-title-main{font-size:20px;line-height:1.2;margin:0;letter-spacing:normal}.headline-kpis{gap:8px;margin:16px 0 8px}.headline-kpis .card{margin:0;padding:9px 12px;border-top:2px solid var(--kpi-accent);background:linear-gradient(110deg,color-mix(in srgb,var(--kpi-accent) 16%,var(--darkblue)),var(--darkblue))}.headline-kpis .label{font-size:12px;line-height:1.35}.headline-kpis .value{font-size:24px;line-height:1.2;margin-top:4px;color:var(--kpi-accent)}.headline-kpis .value>span{font-size:12px;font-weight:500}.headline-kpis+.subtitle{font-size:12px;margin:8px 0 12px}.headline-kpis .indicator-tooltip{color:var(--white)}@media(max-width:760px){.headline-kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}.headline-kpis .card{padding:8px}.headline-kpis .label{font-size:11px}.headline-kpis .value{font-size:21px}.headline-kpis .value>span{font-size:11px}.rb-header h1.rb-title-main{font-size:18px}}
+
+/* Reading-scale typography: ordinary HTML, not projected slides. */
+body{font-size:14px;line-height:1.55}.panel h2{font-size:19px;margin-bottom:12px}.panel h3{font-size:17px}.finding-thesis{font-size:19px;line-height:1.4;margin:10px 0 14px}.finding-list{gap:18px}.finding-list h3{font-size:17px;line-height:1.4;margin:0 0 12px}.finding-list>li,.finding-list>li:first-child{padding:14px 0}.finding-takeaway{font-size:14px}.finding-relevance{font-size:13px}.finding-list>li:last-child{max-width:none;grid-column:auto}.finding-current-date,.finding-timeline-title{font-size:12px;color:var(--soft);margin:6px 0}.finding-current{display:grid;gap:7px;margin-bottom:10px}.finding-current>div{display:grid;grid-template-columns:9px 1fr auto;align-items:baseline;gap:7px;font-size:13px}.finding-current strong{font-size:18px;white-space:nowrap}.finding-swatch{width:8px;height:8px;border-radius:50%;display:inline-block}.finding-indicators{font-size:12px;color:var(--soft)}.finding-history-data{font-size:12px;margin:8px 0}.finding-history-data .table-scroll{max-height:220px}.finding-history-data h4{font-size:13px}.finding-list>li>details{margin:10px 0}.finding-visual{margin:0}.finding-visual svg{min-width:0}.figure details{font-size:13px}.figure details p{margin:8px 0}@media(max-width:760px){.panel h2{font-size:18px}.finding-thesis{font-size:18px}.finding-list h3{font-size:17px}.finding-takeaway{font-size:14px}.finding-visual svg{min-width:360px}.finding-list{gap:4px}}
+.finding-current-bar{grid-column:2/-1;display:block;height:5px;background:var(--line);border-radius:3px;overflow:hidden}.finding-current-bar>span{display:block;height:100%;border-radius:3px}
+.wiki-page{max-width:1080px;margin:24px auto;padding:0 18px 36px}
+    .wiki-page h1{font-size:22px}.wiki-page h2{font-size:19px;margin-top:28px}
+    .wiki-page a{text-decoration:none}
+    .wiki-nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+    .wiki-content{line-height:1.6;overflow-wrap:anywhere;padding:22px}
+    .wiki-content p{font-size:14px}.wiki-content pre{overflow:auto;max-width:100%;font-size:12px}
+    .wiki-content table{border-collapse:collapse;width:100%;font-size:13px}
+    .wiki-content th,.wiki-content td{padding:8px;border-bottom:1px solid var(--line)}
+    .table-wrap{overflow-x:auto}.wiki-nav a[aria-current=page]{font-weight:bold}
+    @media(max-width:600px){.wiki-page{padding:0 12px}.wiki-content{padding:16px}}
+    </style></head><body><header class="rb-header" aria-label="Institutional partners and navigation"><div class="rb-leftwrap"><div class="rb-logo-group"><a href="https://hcss.nl" target="_blank" rel="noopener"><img class="rb-logo" src="assets/hcss_beeldmerk_light.png" alt="HCSS"></a><a href="https://www.gatech.edu" target="_blank" rel="noopener"><img class="rb-logo logo-gt" src="assets/gt.svg" alt="Georgia Tech"></a></div></div><div class="rb-title"><h1 class="rb-title-main">Russia Regime Observatory</h1><a class="rb-nav-btn" href="https://rubase.org/">⌂ RuBase Deliverables</a></div><div class="rb-logo-group rb-logo-right"><a href="https://www.carnegie.org" target="_blank" rel="noopener"><img class="rb-logo logo-ccny" src="assets/ccny_logo.svg" alt="Carnegie Corporation of New York"></a><a href="https://english.defensie.nl/organisation/army" target="_blank" rel="noopener"><img class="rb-logo logo-clas-mark" src="assets/clas_mark.svg" alt="Royal Netherlands Army"></a><a href="https://rubase.org/"><img class="rb-logo" src="assets/rubase_logo.svg" alt="RuBase"></a></div></header><main class="wiki-page"><a href="https://sdspieg.github.io/russia-regime-observatory/">Open the Observatory</a><nav class="wiki-nav" aria-label="Wiki pages"><a href="index.html" aria-current="page">Project substance</a><a href="navigation.html">Wiki directory</a><a href="architecture.html">Architecture</a><a href="changes.html">Changes</a><a href="conventions.html">Conventions</a></nav><nav class="wiki-nav" aria-label="Overview sections"><a href="#purpose-and-questions">Purpose</a><a href="#framework-and-assumptions">Framework</a><a href="#evidence-and-selection">Evidence</a><a href="#method-and-construction">Method</a><a href="#findings-and-implications">Findings</a><a href="#limitations-and-open-questions">Limits</a></nav><article class="panel wiki-content"><h1 id="project-substance">Project substance</h1>
+<h2 id="purpose-and-questions">Purpose and questions</h2>
+<p><span id="paragraph-1" data-claim-status="D"></span>The operational question is whether accumulating material and social pressures are accompanied by observable elite fracture or organized opposition, or instead coexist with continued regime coordination and coercive containment. This restates the analytical distinction in the maintained archive's <code>original_figure_interpretation</code>: pressure can rise while elite rupture and organized dissent lag. The monitor supports evidence-traceable comparison over time; it does not estimate a probability or date of collapse. Source: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">canonical observations and original interpretation</a>.</p>
+<p><span id="paragraph-2" data-claim-status="D"></span>The scope is Russia's wartime regime dynamics, assessed weekly. The current archive covers 5 June through 4 December 2026. A useful result distinguishes stress, expressed dissatisfaction, realized collective action and actual elite breaks, and exposes the evidence or its absence. The intended reading surface is the <a href="https://sdspieg.github.io/russia-regime-observatory/">Observatory</a>; maintenance and release procedures are in the <a href="https://github.com/hcss-utils/rubase-sunburst-template/blob/main/apps/regime-monitor/README.md">README</a>.</p>
+<h2 id="framework-and-assumptions">Framework and assumptions</h2>
+<p><span id="paragraph-3" data-claim-status="D"></span>The implemented conceptual model separates accumulating stress from rupture-related political dynamics. Disagreement is not defection; dissatisfaction is not mobilized dissent; economic strain is not identical to impaired governing capacity. Coercion and adaptation can coexist with pressure. These distinctions are operationalized by the indicator anchors and the archived analytical interpretation in the <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">canonical codebook</a>.</p>
+<p><span id="paragraph-4" data-claim-status="D"></span><strong>Documentation gap:</strong> the reviewed maintained dataset and wiki do not establish the original bibliographic theoretical foundation, comparison with competing regime-stability frameworks, or an original design argument for this precise model. Recover and review the original research notes before attributing academic theories or claiming that alternatives were systematically rejected. The <a href="architecture.html">provenance record</a> preserves the distinction between original coding and later reconstruction.</p>
+<h2 id="evidence-and-selection">Evidence and selection</h2>
+<p><span id="paragraph-5" data-claim-status="D"></span>Seven analyst-coded indicators supply the composites: elite rupture, elite divergence, public dissatisfaction, mobilized dissent, structural-economic stress, coercive securitization and state-capacity erosion. Each observation has dated rationales and source references. The source register separates original mappings, retrospective associations, retrieval qualifications and reviewed quotations. Supplementary Levada percentages and mortality context are contextual series, not additional composite components. Sources: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">canonical keys, observations, sources and supplementary data</a> and <a href="architecture.html">source provenance</a>.</p>
+<p><span id="paragraph-6" data-claim-status="D"></span><strong>Documentation gap:</strong> the archive records the selected indicators and numerical weights, but the reviewed documentation does not recover a systematic inclusion/exclusion argument, construct-coverage assessment, original weight-selection rationale or sensitivity-based justification. Current operational usefulness is not proof that the original choices were validated. Recover those choices or label any new rationale as a proposed redesign. Source: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">recorded weights and validation qualifications</a>.</p>
+<h2 id="method-and-construction">Method and construction</h2>
+<p><span id="paragraph-7" data-claim-status="M"></span>Each accepted weekly observation assigns a score from 1 to 5 to each indicator; fractional values remain analyst judgments on an ordinal scale. The composites are weighted sums in the order below. The weights were read from <code>weights.stress</code> and <code>weights.rupture</code>; each vector sums to one. Source: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">canonical keys, scale and weights</a>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th style="text-align: right;">Regime Stress Index weight</th>
+<th style="text-align: right;">Rupture Potential Index weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elite rupture</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.30</td>
+</tr>
+<tr>
+<td>Elite divergence</td>
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;">0.18</td>
+</tr>
+<tr>
+<td>Public dissatisfaction</td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;">0.12</td>
+</tr>
+<tr>
+<td>Mobilized dissent</td>
+<td style="text-align: right;">0.08</td>
+<td style="text-align: right;">0.22</td>
+</tr>
+<tr>
+<td>Structural-economic stress</td>
+<td style="text-align: right;">0.22</td>
+<td style="text-align: right;">0.18</td>
+</tr>
+<tr>
+<td>Coercive securitization</td>
+<td style="text-align: right;">0.14</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr>
+<td>State-capacity erosion</td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+</tbody>
+</table></div>
+<p><span id="paragraph-8" data-claim-status="D"></span>For weekly indicator values x, RSI = sum(stress weight × x), RPI = sum(rupture weight × x), and the stress–rupture gap = RSI − RPI. Arithmetic aggregation of ordinal codes is a descriptive modeling choice, not independently established interval measurement. A positive gap means the stress composite is higher; it is not a conversion rate or time-to-collapse estimate. The prospective codebook applies from 4 December; numerical coding is held when evidence cannot support a defensible judgment. Historical anchors are not retrospectively invented. Sources: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">weights and prospective continuity rule</a>, <a href="https://github.com/hcss-utils/rubase-sunburst-template/blob/main/scripts/build_regime_observatory.py">builder validation</a> and <a href="https://github.com/hcss-utils/rubase-sunburst-template/blob/main/apps/regime-monitor/site/observatory.js">maintained renderer</a>.</p>
+<h2 id="findings-and-implications">Findings and implications</h2>
+<p><span id="paragraph-9" data-claim-status="M"></span>As of the archived 4 December assessment, RSI is 4.488, RPI 3.288 and their gap 1.200 score points. Structural-economic stress, coercive securitization and state-capacity erosion are at 5.0; elite rupture is 2.0 and mobilized dissent 2.4. The central finding is sustained pressure without a documented organized elite break or mass opposition mobilization in the reviewed reporting window. These are the recorded assessment and calculated composites, not independently measured latent regime conditions. Source: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">4 December observation and overview findings</a>.</p>
+<p><span id="paragraph-10" data-claim-status="D"></span>Economic strain persists, but moderating weekly inflation and reduced planned borrowing qualify claims of imminent financing failure. Formal budget coordination continues despite elite friction. Recorded coercion and small solidarity events do not establish a mass protest wave. Disrupted statistics and fuel prioritization indicate impaired capacity alongside continuing adaptation. These distinctions explain why high stress does not by itself establish political rupture. Source: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">dated indicator rationales, counterevidence and five findings</a>.</p>
+<p><span id="paragraph-11" data-claim-status="D"></span>November polling records 68% favoring peace negotiations alongside 71% support for military action. These are separate questions, not mutually exclusive shares or an individual-level cross-tab. The supplementary history preserves the absent January 2023 peace observation and the publisher's military-support line-chart endpoint of 70% versus 71% in the release text and labeled response-category bar. This supports a qualified account of attitudes, not an inference of open regime rejection. Source: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">Levada transcription, source representations and comparability notes</a>.</p>
+<h2 id="limitations-and-open-questions">Limitations and open questions</h2>
+<p><span id="paragraph-12" data-claim-status="D"></span>Complete original indicator anchors and numerical confidence have not been recovered. Historical reconstruction, source dependence, reporting omissions and repression constrain inference. The prospective operational codebook is not independent calibration; the first prospective assessment retained prior values as an explicit continuity judgment. Ceiling scores limit discrimination above the top band. Correlations in the short reconstructed series are descriptive, not causal. Sources: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">scale, validation note and original interpretation</a> and <a href="architecture.html">provenance</a>.</p>
+<p><span id="paragraph-13" data-claim-status="D"></span>The next substantive questions are whether current indicator definitions cover the relevant mechanisms, whether alternative weights change the interpretation, what evidence warrants movement away from continuity judgments, and how to validate the scores against independently specified outcomes. These are open research tasks, not completed validation. Successful browser tests or an existing-period automation integration establish application behavior, not research validity or execution of a future scheduled assessment. Sources: <a href="https://sdspieg.github.io/russia-regime-observatory/canonical.json">current method limitations</a> and <a href="https://github.com/hcss-utils/rubase-sunburst-template/blob/main/apps/regime-monitor/README.md">operational verification boundary</a>.</p></article></main></body></html>

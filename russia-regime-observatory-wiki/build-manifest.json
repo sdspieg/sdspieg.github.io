@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "project.md": "6ef61f8060978ae5d0d91ed70943526a68b2e5ba0383e24dbdb18243afd521c6",
+    "index.md": "78adffc2297be19f504162ce3473c7757421c3c5365f32ddbda03fa7d81c61b5",
+    "observatory.md": "d4b39e7016bdf09dc435d0f23e567e4db08ff0247b69df1dac4d05204570de29",
+    "log.md": "9d3ef6bac5f1734c44eb69d7ca6ac08cd24c9961cb3aa2e95460c9f4f24afb8d",
+    "SCHEMA.md": "df557e10ac791a7a12c3e70dec7f9809ca0592a7bcb6d770eda2b4cea5e89862"
+  },
+  "house_frame_sha256": "e917de0c6688c5297a6a128c80566e5d2691eea2b50c637d54dffa2888df872a",
+  "files": {
+    "architecture.html": "387b34da33b0bcc5a025773858b13adccd256c024102a79549e5ef0e95ecd8b0",
+    "assets/ccny_logo.svg": "62d9c7c8cdc62c18460cd29feefef873e36cb9005b7b97238c5913c0ecec860f",
+    "assets/clas_mark.svg": "526a274a821efe732e7a3445c75713282801f7fede22e8f8a710cfe9d87df958",
+    "assets/gt.svg": "d981e07deb212e8c74a2930183070d3373b79355543e045dcb667a2ec5d47b92",
+    "assets/hcss_beeldmerk_light.png": "5f69678ad82aeccc21461b0505faae18df657f64baf07471ba6abf5052efd3ee",
+    "assets/rubase_logo.svg": "4e07703a813499f216866158385325137ea2407f26cbd06c0443e686ddad204b",
+    "changes.html": "6a50cb4e01e8f1c64c94ab432d8412683a2708d15e87c66249ec1b21aff5df1d",
+    "conventions.html": "62096fc5bca6f09ef7b544aa06cc1c79e561e5702956b5bea2e1a6f052d1e50f",
+    "index.html": "86c3bb95b6a098aa378bcb7420b1aac3f69e1c9fbfd95b911950602edf9d1211",
+    "navigation.html": "173578c5b679d325f4412b4564b32f427fd997f10aff582ab1d2ad03e93920d9"
+  }
+}
