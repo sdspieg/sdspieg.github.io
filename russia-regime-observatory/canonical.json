@@ -11835,11 +11835,20 @@
           "translation": "Dmitry Medvedev was re-elected chairman of United Russia",
           "qualification": "Event and publication 6 Dec. Party's official announcement shows formal leadership continuity, not private consensus. The separate official report on Yakushev's re-election (https://er.ru/activity/news/obnovlyonnyj-generalnyj-sovet-edinoj-rossii-izbral-sekretarya-gensoveta) is same-party corroboration; independent verification of internal cohesion unavailable.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**United Russia — 2026-12-06, [Единая Россия избрала руководящие органы партии](https://er.ru/activity/news/edinaya-rossiya-izbrala-rukovodyashie-organy-partii).** Original: «Председателем «Единой России» переизбрали Дмитрия Медведева» — Dmitry Medvedev was re-elected chairman of United Russia. Event and publication 6 Dec. Party's official announcement shows formal leadership continuity, not private consensus. The separate official report on Yakushev's re-election (https://er.ru/activity/news/obnovlyonnyj-generalnyj-sovet-edinoj-rossii-izbral-sekretarya-gensoveta) is same-party corroboration; independent verification of internal cohesion unavailable.",
+          "text": "**United Russia — 2026-12-06, [Единая Россия избрала руководящие органы партии](https://er.ru/activity/news/edinaya-rossiya-izbrala-rukovodyashie-organy-partii).** Original: «Председателем «Единой России» переизбрали Дмитрия Медведева» — Dmitry Medvedev was re-elected chairman of United Russia. Event and publication 6 Dec. Party's official announcement shows formal leadership continuity, not private consensus. The separate official report on Yakushev's re-election (https://er.ru/activity/news/obnovlyonnyj-generalnyj-sovet-edinoj-rossii-izbral-sekretarya-gensoveta) is same-party corroboration; independent verification of internal cohesion unavailable. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://er.ru/activity/news/edinaya-rossiya-izbrala-rukovodyashie-organy-partii",
+            "final_url": "https://er.ru/activity/news/edinaya-rossiya-izbrala-rukovodyashie-organy-partii",
+            "status": 200,
+            "sha256": "77a6eeaaac03566a6d9963e2f9035aa0a1a4bd3568c8db7cf0e00b6917aac9e6",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:10.110065+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -11855,11 +11864,16 @@
           "translation": "taxing a company's financial result rather than its turnover and revenues",
           "qualification": "Shokhin advocated profit-based taxation and acknowledged fiscal revenue needs. Interview reported 8 Dec; precise interview time not independently established. Proposed meeting and policy, not enacted change; evidence of bargaining, not a silovik split. Original RBC interview not retrieved.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Nacio.ru (reporting RBC interview) — 2026-12-08, [Бизнес готовится обсудить с Путиным донастройку налоговой системы](https://nacio.ru/news/biznes-gotovitsya-obsudit-s-putinym-donastroyku-2026-12-08).** Original: «обложения финансового результата компании, а не обложения выручки и доходов» — taxing a company's financial result rather than its turnover and revenues. Shokhin advocated profit-based taxation and acknowledged fiscal revenue needs. Interview reported 8 Dec; precise interview time not independently established. Proposed meeting and policy, not enacted change; evidence of bargaining, not a silovik split. Original RBC interview not retrieved.",
+          "text": "**Nacio.ru (reporting RBC interview) — 2026-12-08, [Бизнес готовится обсудить с Путиным донастройку налоговой системы](https://nacio.ru/news/biznes-gotovitsya-obsudit-s-putinym-donastroyku-2026-12-08).** Original: «обложения финансового результата компании, а не обложения выручки и доходов» — taxing a company's financial result rather than its turnover and revenues. Shokhin advocated profit-based taxation and acknowledged fiscal revenue needs. Interview reported 8 Dec; precise interview time not independently established. Proposed meeting and policy, not enacted change; evidence of bargaining, not a silovik split. Original RBC interview not retrieved. Local review, 11 December: Direct local retrieval unavailable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Cloud indexed excerpt remains separately attributed; not independently validated locally.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://nacio.ru/news/biznes-gotovitsya-obsudit-s-putinym-donastroyku-2026-12-08",
+            "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "note": "Direct local retrieval unavailable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Cloud indexed excerpt remains separately attributed; not independently validated locally."
           }
         },
         {
@@ -11875,11 +11889,20 @@
           "translation": "This is not nationalization, it is simply fighting corruption",
           "qualification": "Event 10 Dec. Putin defended domestic asset seizures and differentiated foreign temporary administration; possible return of control is conditional. This is official framing, not proof of legality or new seizures. Counterevidence to an open split: centralized public justification.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Vedomosti — Anna Vinogradova — 2026-12-10, [Что Путин рассказал о национализации и внешнем управлении](https://www.vedomosti.ru/economics/articles/2026/12/10/1419729-chto-putin-rasskazal).** Original: «Это не национализация, это просто борьба с коррупцией» — This is not nationalization, it is simply fighting corruption. Event 10 Dec. Putin defended domestic asset seizures and differentiated foreign temporary administration; possible return of control is conditional. This is official framing, not proof of legality or new seizures. Counterevidence to an open split: centralized public justification.",
+          "text": "**Vedomosti — Anna Vinogradova — 2026-12-10, [Что Путин рассказал о национализации и внешнем управлении](https://www.vedomosti.ru/economics/articles/2026/12/10/1419729-chto-putin-rasskazal).** Original: «Это не национализация, это просто борьба с коррупцией» — This is not nationalization, it is simply fighting corruption. Event 10 Dec. Putin defended domestic asset seizures and differentiated foreign temporary administration; possible return of control is conditional. This is official framing, not proof of legality or new seizures. Counterevidence to an open split: centralized public justification. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.vedomosti.ru/economics/articles/2026/12/10/1419729-chto-putin-rasskazal",
+            "final_url": "https://www.vedomosti.ru/economics/articles/2026/12/10/1419729-chto-putin-rasskazal",
+            "status": 200,
+            "sha256": "c42470d47d0e68e0e31b01e93996e86d379fa4adb97e9a848cd22bc83e049b27",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:10.842923+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -11896,11 +11919,20 @@
           "translation": "",
           "qualification": "10 Dec event and publication. Reuters English translation quotes Putin supporting Nabiullina for another term and stating the deficit is under control at 2.8% of GDP. Conditional endorsement, not appointment; current estimate, not audited full-year outturn. No original Russian transcript retrieved; official transcript https://kremlin.ru/events/president/news/81516 was inaccessible. Distinguish public coordination from latent competition.",
           "provenance": "Retrieved English Reuters syndication; no Russian original claimed.",
-          "text": "**Reuters via Internazionale — 2026-12-10, [Putin on Ukraine war, the Russian economy and relations with the US](https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/putin-on-ukraine-war-the-russian-economy-and-relations-with-the-us).** 10 Dec event and publication. Reuters English translation quotes Putin supporting Nabiullina for another term and stating the deficit is under control at 2.8% of GDP. Conditional endorsement, not appointment; current estimate, not audited full-year outturn. No original Russian transcript retrieved; official transcript https://kremlin.ru/events/president/news/81516 was inaccessible. Distinguish public coordination from latent competition.",
+          "text": "**Reuters via Internazionale — 2026-12-10, [Putin on Ukraine war, the Russian economy and relations with the US](https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/putin-on-ukraine-war-the-russian-economy-and-relations-with-the-us).** 10 Dec event and publication. Reuters English translation quotes Putin supporting Nabiullina for another term and stating the deficit is under control at 2.8% of GDP. Conditional endorsement, not appointment; current estimate, not audited full-year outturn. No original Russian transcript retrieved; official transcript https://kremlin.ru/events/president/news/81516 was inaccessible. Distinguish public coordination from latent competition. Local review, 11 December: Direct source retrieved locally; English syndication, no Russian quotation claimed.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/putin-on-ukraine-war-the-russian-economy-and-relations-with-the-us",
+            "final_url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/putin-on-ukraine-war-the-russian-economy-and-relations-with-the-us",
+            "status": 200,
+            "sha256": "c1ccb590edd6aa2dfd910e1813a2dde2d6b920ff021bbba3bc140d4658e8fae3",
+            "quote_present_normalized": false,
+            "checked_at": "2026-12-11T07:33:10.092433+00:00",
+            "note": "Direct source retrieved locally; English syndication, no Russian quotation claimed."
           }
         },
         {
@@ -11916,11 +11948,20 @@
           "translation": "The potential for protests with economic and political demands remains low",
           "qualification": "Fieldwork 17–25 Nov, n=1,625 adults, face-to-face at home, 137 settlements/50 federal subjects. Economic protest expectation 16%, personal willingness 12%, each −4pp since April; political expectation 11%, willingness 9%, each −3pp. Not December fieldwork, not observed protest, and authoritarian response bias applies. Same survey wave as 1 Dec peace preference; no independent replication.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Levada Center — 2026-12-10, [Протестный потенциал в ноябре 2026 года](https://www.levada.ru/2026/12/10/protestnyi-potentsial-v-noyabre-2026-goda/).** Original: «Потенциал протестов с экономическими и политическими требованиями остаётся на низком уровне» — The potential for protests with economic and political demands remains low. Fieldwork 17–25 Nov, n=1,625 adults, face-to-face at home, 137 settlements/50 federal subjects. Economic protest expectation 16%, personal willingness 12%, each −4pp since April; political expectation 11%, willingness 9%, each −3pp. Not December fieldwork, not observed protest, and authoritarian response bias applies. Same survey wave as 1 Dec peace preference; no independent replication.",
+          "text": "**Levada Center — 2026-12-10, [Протестный потенциал в ноябре 2026 года](https://www.levada.ru/2026/12/10/protestnyi-potentsial-v-noyabre-2026-goda/).** Original: «Потенциал протестов с экономическими и политическими требованиями остаётся на низком уровне» — The potential for protests with economic and political demands remains low. Fieldwork 17–25 Nov, n=1,625 adults, face-to-face at home, 137 settlements/50 federal subjects. Economic protest expectation 16%, personal willingness 12%, each −4pp since April; political expectation 11%, willingness 9%, each −3pp. Not December fieldwork, not observed protest, and authoritarian response bias applies. Same survey wave as 1 Dec peace preference; no independent replication. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.levada.ru/2026/12/10/protestnyi-potentsial-v-noyabre-2026-goda/",
+            "final_url": "https://www.levada.ru/2026/12/10/protestnyi-potentsial-v-noyabre-2026-goda/",
+            "status": 200,
+            "sha256": "f795d0c1cdd8f8baff4e7069f7da2ad36a0d1801aa9274d23b439d582a6511eb",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:13.378223+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -11936,11 +11977,21 @@
           "translation": "issued a warning to regional branch head Dmitry Anisimov",
           "qualification": "Police warning reportedly delivered evening 9 Dec, based on party press office. Planned 10 Dec rally; original notification 27 Nov and refusal 1 Dec are prior-period events; warning is new. Actual rally turnout/outcome not verified.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Kommersant — 2026-12-09, [Полиция предостерегла главу петербургского «Яблока» о недопустимости митингов](https://www.kommersant.ru/doc/9167476).** Original: «вручили руководителю регионального отделения Дмитрию Анисимову предостережение» — issued a warning to regional branch head Dmitry Anisimov. Police warning reportedly delivered evening 9 Dec, based on party press office. Planned 10 Dec rally; original notification 27 Nov and refusal 1 Dec are prior-period events; warning is new. Actual rally turnout/outcome not verified.",
+          "text": "**Kommersant — 2026-12-09, [Полиция предостерегла главу петербургского «Яблока» о недопустимости митингов](https://www.kommersant.ru/doc/9167476).** Original: «вручили руководителю регионального отделения Дмитрию Анисимову предостережение» — issued a warning to regional branch head Dmitry Anisimov. Police warning reportedly delivered evening 9 Dec, based on party press office. Planned 10 Dec rally; original notification 27 Nov and refusal 1 Dec are prior-period events; warning is new. Actual rally turnout/outcome not verified. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization. Date correction: the publisher timestamp is 9 December at 20:24; the cloud record labeled publication 10 December.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.kommersant.ru/doc/9167476",
+            "final_url": "https://www.kommersant.ru/doc/9167476",
+            "status": 200,
+            "sha256": "58a04c2028be1447aa99c775f09fd717addb59106a0e38ca9df0ed6d47c15cb4",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:12.370420+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
+            "cloud_recorded_date": "2026-12-09"
           }
         },
         {
@@ -11956,11 +12007,20 @@
           "translation": "residents were summoned to police over video appeals to Putin",
           "qualification": "Headline-based retrieval, published 10 Dec; exact summons date not separately established. Appeals to the incumbent are not automatically anti-regime activity. Independent corroboration pending.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**OVD-Info — 2026-12-10, [Во Владимирской области жителей вызвали в полицию из-за видеообращений к Путину](https://ovd.info/express-news/2026/12/10/vo-vladimirskoy-oblasti-zhiteley-vyzvali-v-policiyu-iz-za-videoobrashcheniy).** Original: «жителей вызвали в полицию из-за видеообращений к Путину» — residents were summoned to police over video appeals to Putin. Headline-based retrieval, published 10 Dec; exact summons date not separately established. Appeals to the incumbent are not automatically anti-regime activity. Independent corroboration pending.",
+          "text": "**OVD-Info — 2026-12-10, [Во Владимирской области жителей вызвали в полицию из-за видеообращений к Путину](https://ovd.info/express-news/2026/12/10/vo-vladimirskoy-oblasti-zhiteley-vyzvali-v-policiyu-iz-za-videoobrashcheniy).** Original: «жителей вызвали в полицию из-за видеообращений к Путину» — residents were summoned to police over video appeals to Putin. Headline-based retrieval, published 10 Dec; exact summons date not separately established. Appeals to the incumbent are not automatically anti-regime activity. Independent corroboration pending. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://ovd.info/express-news/2026/12/10/vo-vladimirskoy-oblasti-zhiteley-vyzvali-v-policiyu-iz-za-videoobrashcheniy",
+            "final_url": "https://ovd.info/express-news/2026/12/10/vo-vladimirskoy-oblasti-zhiteley-vyzvali-v-policiyu-iz-za-videoobrashcheniy",
+            "status": 200,
+            "sha256": "b50c8a2ffc7e39575d99af933ad10816a9b2bc8a7540f6a667476dd7c78ae396",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:12.713363+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -11976,11 +12036,20 @@
           "translation": "recording an appeal to Putin was prohibited",
           "qualification": "Headline-based retrieval, 8 Dec publication; separate event timing and legal documentation not recovered. Illustrates preemption, not realized multi-city protest.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**OVD-Info — 2026-12-08, [На Урале запретили запись обращения к Путину, посчитав ее публичным мероприятием](https://ovd.info/express-news/2026/12/08/na-urale-zapretili-zapis-obrashcheniya-k-putinu-poschitav-ee-publichnym).** Original: «запретили запись обращения к Путину» — recording an appeal to Putin was prohibited. Headline-based retrieval, 8 Dec publication; separate event timing and legal documentation not recovered. Illustrates preemption, not realized multi-city protest.",
+          "text": "**OVD-Info — 2026-12-08, [На Урале запретили запись обращения к Путину, посчитав ее публичным мероприятием](https://ovd.info/express-news/2026/12/08/na-urale-zapretili-zapis-obrashcheniya-k-putinu-poschitav-ee-publichnym).** Original: «запретили запись обращения к Путину» — recording an appeal to Putin was prohibited. Headline-based retrieval, 8 Dec publication; separate event timing and legal documentation not recovered. Illustrates preemption, not realized multi-city protest. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://ovd.info/express-news/2026/12/08/na-urale-zapretili-zapis-obrashcheniya-k-putinu-poschitav-ee-publichnym",
+            "final_url": "https://ovd.info/express-news/2026/12/08/na-urale-zapretili-zapis-obrashcheniya-k-putinu-poschitav-ee-publichnym",
+            "status": 200,
+            "sha256": "4aaa2911f329eba93f7fbd3c55472932eaa374b1b120b5a1077792b7e526fbc3",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:12.633052+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -11996,11 +12065,20 @@
           "translation": "schoolchildren were locked in classrooms",
           "qualification": "Headline-based report of alleged prevention of solidarity protest, published 7 Dec; precise event date, turnout and corroboration pending. Local employment grievance, not necessarily regime opposition.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**OVD-Info — 2026-12-07, [В Братске школьников заперли в классах, чтобы помешать митингу в поддержку уволенного учителя](https://ovd.info/express-news/2026/12/07/v-bratske-shkolnikov-zaperli-v-klassakh-chtoby-pomeshat-mitingu-v).** Original: «школьников заперли в классах» — schoolchildren were locked in classrooms. Headline-based report of alleged prevention of solidarity protest, published 7 Dec; precise event date, turnout and corroboration pending. Local employment grievance, not necessarily regime opposition.",
+          "text": "**OVD-Info — 2026-12-07, [В Братске школьников заперли в классах, чтобы помешать митингу в поддержку уволенного учителя](https://ovd.info/express-news/2026/12/07/v-bratske-shkolnikov-zaperli-v-klassakh-chtoby-pomeshat-mitingu-v).** Original: «школьников заперли в классах» — schoolchildren were locked in classrooms. Headline-based report of alleged prevention of solidarity protest, published 7 Dec; precise event date, turnout and corroboration pending. Local employment grievance, not necessarily regime opposition. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://ovd.info/express-news/2026/12/07/v-bratske-shkolnikov-zaperli-v-klassakh-chtoby-pomeshat-mitingu-v",
+            "final_url": "https://ovd.info/express-news/2026/12/07/v-bratske-shkolnikov-zaperli-v-klassakh-chtoby-pomeshat-mitingu-v",
+            "status": 200,
+            "sha256": "d46fd70f5be67a4b6baf762f5daf312be4fe3d2c04f644820f4cd4e0787a7cbf",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:13.568761+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -12015,11 +12093,20 @@
           "translation": "sentenced in absentia to seven and a half years in a penal colony",
           "qualification": "Headline-based retrieval on 9 Dec; conviction reported, physical incarceration not implied. Court ruling and separate event date not independently retrieved.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**OVD-Info — 2026-12-09, [Антрополога заочно приговорили к 7,5 годам колонии за посты о войне](https://ovd.info/express-news/2026/12/09/antropologa-zaochno-prigovorili-k-75-godam-kolonii-za-posty-o-voyne-ee-delo).** Original: «заочно приговорили к 7,5 годам колонии» — sentenced in absentia to seven and a half years in a penal colony. Headline-based retrieval on 9 Dec; conviction reported, physical incarceration not implied. Court ruling and separate event date not independently retrieved.",
+          "text": "**OVD-Info — 2026-12-09, [Антрополога заочно приговорили к 7,5 годам колонии за посты о войне](https://ovd.info/express-news/2026/12/09/antropologa-zaochno-prigovorili-k-75-godam-kolonii-za-posty-o-voyne-ee-delo).** Original: «заочно приговорили к 7,5 годам колонии» — sentenced in absentia to seven and a half years in a penal colony. Headline-based retrieval on 9 Dec; conviction reported, physical incarceration not implied. Court ruling and separate event date not independently retrieved. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://ovd.info/express-news/2026/12/09/antropologa-zaochno-prigovorili-k-75-godam-kolonii-za-posty-o-voyne-ee-delo",
+            "final_url": "https://ovd.info/express-news/2026/12/09/antropologa-zaochno-prigovorili-k-75-godam-kolonii-za-posty-o-voyne-ee-delo",
+            "status": 200,
+            "sha256": "fe845984517c37958083650b56c4c19df5b8d988ae19e3b3def8f3a3d968f999",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:13.798771+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -12034,11 +12121,20 @@
           "translation": "Journalist Mikhail Afanasyev was released",
           "qualification": "Headline-based report published 10 Dec; separate release date and reason not verified. Counterevidence to monotonically increasing detention, not evidence of a general policy relaxation.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**OVD-Info — 2026-12-10, [На свободу вышел журналист Михаил Афанасьев](https://ovd.info/express-news/2026/12/10/na-svobodu-vyshel-zhurnalist-mikhail-afanasev-osuzhdennyy-za-statyu-ob).** Original: «На свободу вышел журналист Михаил Афанасьев» — Journalist Mikhail Afanasyev was released. Headline-based report published 10 Dec; separate release date and reason not verified. Counterevidence to monotonically increasing detention, not evidence of a general policy relaxation.",
+          "text": "**OVD-Info — 2026-12-10, [На свободу вышел журналист Михаил Афанасьев](https://ovd.info/express-news/2026/12/10/na-svobodu-vyshel-zhurnalist-mikhail-afanasev-osuzhdennyy-za-statyu-ob).** Original: «На свободу вышел журналист Михаил Афанасьев» — Journalist Mikhail Afanasyev was released. Headline-based report published 10 Dec; separate release date and reason not verified. Counterevidence to monotonically increasing detention, not evidence of a general policy relaxation. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://ovd.info/express-news/2026/12/10/na-svobodu-vyshel-zhurnalist-mikhail-afanasev-osuzhdennyy-za-statyu-ob",
+            "final_url": "https://ovd.info/express-news/2026/12/10/na-svobodu-vyshel-zhurnalist-mikhail-afanasev-osuzhdennyy-za-statyu-ob",
+            "status": 200,
+            "sha256": "2e47dde2b66db15d58c029f40079a218b918a5be50ab592b657e5addca170499",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:13.578886+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -12055,11 +12151,20 @@
           "translation": "Gasoline prices rose by 1.03% between 1 and 7 December",
           "qualification": "Official data as reported by Interfax, 1–7 Dec event window partly overlaps prior reporting period; published 9 Dec. Weekly CPI +0.31% vs +0.19%, YTD +7.25%, ministry annual estimate 7.52%; seasonal produce contributed. Exact November CPI delayed from 9 to 16 Dec after cyberattacks; weekly data still delivered. Direct Rosstat release not retrieved; do not treat annual estimate as final.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Interfax (Rosstat and Ministry of Economic Development) — 2026-12-09, [Инфляция в РФ с 1 по 7 декабря составила 0,31%, годовая превысила 7,5%](https://www.interfax.ru/business/1134493).** Original: «Цены на бензин с 1 по 7 декабря выросли на 1,03%» — Gasoline prices rose by 1.03% between 1 and 7 December. Official data as reported by Interfax, 1–7 Dec event window partly overlaps prior reporting period; published 9 Dec. Weekly CPI +0.31% vs +0.19%, YTD +7.25%, ministry annual estimate 7.52%; seasonal produce contributed. Exact November CPI delayed from 9 to 16 Dec after cyberattacks; weekly data still delivered. Direct Rosstat release not retrieved; do not treat annual estimate as final.",
+          "text": "**Interfax (Rosstat and Ministry of Economic Development) — 2026-12-09, [Инфляция в РФ с 1 по 7 декабря составила 0,31%, годовая превысила 7,5%](https://www.interfax.ru/business/1134493).** Original: «Цены на бензин с 1 по 7 декабря выросли на 1,03%» — Gasoline prices rose by 1.03% between 1 and 7 December. Official data as reported by Interfax, 1–7 Dec event window partly overlaps prior reporting period; published 9 Dec. Weekly CPI +0.31% vs +0.19%, YTD +7.25%, ministry annual estimate 7.52%; seasonal produce contributed. Exact November CPI delayed from 9 to 16 Dec after cyberattacks; weekly data still delivered. Direct Rosstat release not retrieved; do not treat annual estimate as final. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.interfax.ru/business/1134493",
+            "final_url": "https://www.interfax.ru/business/1134493",
+            "status": 200,
+            "sha256": "7f31bd01505c45ccdbc6e0568a76093c86255896d6a790a8137e68b0f23b7019",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:14.547422+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -12075,11 +12180,20 @@
           "translation": "There is a small shortage, but it will not be critical",
           "qualification": "10 Dec event and publication; official admission of shortage and continued imports, claims rapid repair and noncritical outlook. RBC and Fontanka separately reported the same speech, not independent verification of recovery.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Interfax — 2026-12-10, [Путин отметил, что небольшой дефицит топлива в РФ есть, но он не будет критическим](https://www.interfax.ru/amp/1134698).** Original: «Небольшой дефицит есть, но не будет критическим» — There is a small shortage, but it will not be critical. 10 Dec event and publication; official admission of shortage and continued imports, claims rapid repair and noncritical outlook. RBC and Fontanka separately reported the same speech, not independent verification of recovery.",
+          "text": "**Interfax — 2026-12-10, [Путин отметил, что небольшой дефицит топлива в РФ есть, но он не будет критическим](https://www.interfax.ru/amp/1134698).** Original: «Небольшой дефицит есть, но не будет критическим» — There is a small shortage, but it will not be critical. 10 Dec event and publication; official admission of shortage and continued imports, claims rapid repair and noncritical outlook. RBC and Fontanka separately reported the same speech, not independent verification of recovery. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.interfax.ru/amp/1134698",
+            "final_url": "https://www.interfax.ru/amp/1134698",
+            "status": 200,
+            "sha256": "1d8a7f37c46a4115c94c91094cf8bb3bcac0a76d161f3917f2bbec92771af602",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:14.594590+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -12095,11 +12209,20 @@
           "translation": "",
           "qualification": "Published 10 Dec 15:00 EST, before cutoff. Bloomberg reports depressed refinery throughput, restrictions on gasoline sales in November and continued imports; cumulative refinery-strike tally is not a weekly count. Crude exports increased over four weeks through 6 Dec; counterevidence to a one-directional fiscal deterioration. No Russian original (English publisher).",
           "provenance": "Retrieved English syndication, paraphrase.",
-          "text": "**Bloomberg via Rigzone — 2026-12-10, [Putin Insists Fuel Shortages Will Not Become Critical](https://www.rigzone.com/news/wire/putin_insists_fuel_shortages_will_not_become_critical-10-dec-2026-185286-article/).** Published 10 Dec 15:00 EST, before cutoff. Bloomberg reports depressed refinery throughput, restrictions on gasoline sales in November and continued imports; cumulative refinery-strike tally is not a weekly count. Crude exports increased over four weeks through 6 Dec; counterevidence to a one-directional fiscal deterioration. No Russian original (English publisher).",
+          "text": "**Bloomberg via Rigzone — 2026-12-10, [Putin Insists Fuel Shortages Will Not Become Critical](https://www.rigzone.com/news/wire/putin_insists_fuel_shortages_will_not_become_critical-10-dec-2026-185286-article/).** Published 10 Dec 15:00 EST, before cutoff. Bloomberg reports depressed refinery throughput, restrictions on gasoline sales in November and continued imports; cumulative refinery-strike tally is not a weekly count. Crude exports increased over four weeks through 6 Dec; counterevidence to a one-directional fiscal deterioration. No Russian original (English publisher). Local review, 11 December: Direct local retrieval unavailable: 403. Cloud indexed excerpt remains separately attributed; not independently validated locally.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.rigzone.com/news/wire/putin_insists_fuel_shortages_will_not_become_critical-10-dec-2026-185286-article/",
+            "final_url": "https://www.rigzone.com/news/wire/putin_insists_fuel_shortages_will_not_become_critical-10-dec-2026-185286-article/",
+            "status": 403,
+            "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+            "quote_present_normalized": false,
+            "checked_at": "2026-12-11T07:33:14.415834+00:00",
+            "note": "Direct local retrieval unavailable: 403. Cloud indexed excerpt remains separately attributed; not independently validated locally."
           }
         },
         {
@@ -12115,11 +12238,20 @@
           "translation": "",
           "qualification": "10 Dec government meeting as reported by Reuters. Port expansion is under consideration, not completed. Industry-source November gasoline output −24% month-on-month is an attributed estimate, not directly recovered official data. Illustrates both supply impairment and adaptation.",
           "provenance": "Retrieved news summary only, not a direct quotation.",
-          "text": "**Reuters — 2026-12-10, [Russian government says it is considering port infrastructure expansion to handle more fuel imports](https://www.reuters.com/business/energy/russian-government-says-it-is-considering-port-infrastructure-expansion-handle-2026-12-10/).** 10 Dec government meeting as reported by Reuters. Port expansion is under consideration, not completed. Industry-source November gasoline output −24% month-on-month is an attributed estimate, not directly recovered official data. Illustrates both supply impairment and adaptation.",
+          "text": "**Reuters — 2026-12-10, [Russian government says it is considering port infrastructure expansion to handle more fuel imports](https://www.reuters.com/business/energy/russian-government-says-it-is-considering-port-infrastructure-expansion-handle-2026-12-10/).** 10 Dec government meeting as reported by Reuters. Port expansion is under consideration, not completed. Industry-source November gasoline output −24% month-on-month is an attributed estimate, not directly recovered official data. Illustrates both supply impairment and adaptation. Local review, 11 December: Direct local retrieval unavailable: 401. Cloud indexed excerpt remains separately attributed; not independently validated locally.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.reuters.com/business/energy/russian-government-says-it-is-considering-port-infrastructure-expansion-handle-2026-12-10/",
+            "final_url": "https://www.reuters.com/business/energy/russian-government-says-it-is-considering-port-infrastructure-expansion-handle-2026-12-10/",
+            "status": 401,
+            "sha256": "96806aa6a4aa03a7e79e55adf3fbdf6d3201a81b3536c9b8d31d62191ab7f59e",
+            "quote_present_normalized": false,
+            "checked_at": "2026-12-11T07:33:14.461113+00:00",
+            "note": "Direct local retrieval unavailable: 401. Cloud indexed excerpt remains separately attributed; not independently validated locally."
           }
         },
         {
@@ -12135,11 +12267,20 @@
           "translation": "there is a budget deficit, but it is under control",
           "qualification": "10 Dec presidential forecast of 2.8% GDP rather than prior 3.2%; 6 Dec Siluanov forecast below 3% (https://www.interfax.ru/chronicle/byudzhet-rf.html). Positive counterevidence; full-year outturn and causal basis not yet established.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**Interfax — 2026-12-10, [Президент сказал, что дефицит бюджета РФ в 2026 году может составить 2,8% ВВП](https://www.interfax.ru/business/1134686).** Original: «дефицит бюджета есть, но он под контролем находится» — there is a budget deficit, but it is under control. 10 Dec presidential forecast of 2.8% GDP rather than prior 3.2%; 6 Dec Siluanov forecast below 3% (https://www.interfax.ru/chronicle/byudzhet-rf.html). Positive counterevidence; full-year outturn and causal basis not yet established.",
+          "text": "**Interfax — 2026-12-10, [Президент сказал, что дефицит бюджета РФ в 2026 году может составить 2,8% ВВП](https://www.interfax.ru/business/1134686).** Original: «дефицит бюджета есть, но он под контролем находится» — there is a budget deficit, but it is under control. 10 Dec presidential forecast of 2.8% GDP rather than prior 3.2%; 6 Dec Siluanov forecast below 3% (https://www.interfax.ru/chronicle/byudzhet-rf.html). Positive counterevidence; full-year outturn and causal basis not yet established. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://www.interfax.ru/business/1134686",
+            "final_url": "https://www.interfax.ru/business/1134686",
+            "status": 200,
+            "sha256": "736822dc604dae0fddd439dd7ee2e8bc87ddb7d4150f3508ac01794a46779c0e",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:15.467550+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         },
         {
@@ -12155,16 +12296,25 @@
           "translation": "the power went off, the heat disappeared",
           "qualification": "Review period 30 Nov–6 Dec, overlaps last reporting week; 25,977 problem-related social posts reported, not unique verified incidents. Examples dated 5 Dec (Dubki) and 6 Dec (Kobyakovo). Partisan monitoring, selection and duplication bias; local official restoration data not retrieved. Some earlier incidents belong to prior week; no extrapolation to nationwide collapse.",
           "provenance": "Retrieved publisher excerpt; quotation identified explicitly; other content is paraphrase.",
-          "text": "**CPRF / CIPKR — 2026-12-08, [Мониторинг ЖКХ-напряжённости в Российских регионах: Первая неделя зимы](https://kprf.ru/politindx/249364.html).** Original: «погас свет, пропало тепло» — the power went off, the heat disappeared. Review period 30 Nov–6 Dec, overlaps last reporting week; 25,977 problem-related social posts reported, not unique verified incidents. Examples dated 5 Dec (Dubki) and 6 Dec (Kobyakovo). Partisan monitoring, selection and duplication bias; local official restoration data not retrieved. Some earlier incidents belong to prior week; no extrapolation to nationwide collapse.",
+          "text": "**CPRF / CIPKR — 2026-12-08, [Мониторинг ЖКХ-напряжённости в Российских регионах: Первая неделя зимы](https://kprf.ru/politindx/249364.html).** Original: «погас свет, пропало тепло» — the power went off, the heat disappeared. Review period 30 Nov–6 Dec, overlaps last reporting week; 25,977 problem-related social posts reported, not unique verified incidents. Examples dated 5 Dec (Dubki) and 6 Dec (Kobyakovo). Partisan monitoring, selection and duplication bias; local official restoration data not retrieved. Some earlier incidents belong to prior week; no extrapolation to nationwide collapse. Local review, 11 December: Direct source retrieved locally; original-language excerpt matched after whitespace normalization.",
           "reviewed_at": "2026-12-11T08:00:49+01:00",
           "access": {
             "checked_at": "2026-12-11T08:00:49+01:00",
             "excerpt_check_note": "Publisher or syndication text retrieved via web index; direct HTTP status and complete source-byte digest not independently checked."
+          },
+          "local_review": {
+            "url": "https://kprf.ru/politindx/249364.html",
+            "final_url": "https://kprf.ru/politindx/249364.html",
+            "status": 200,
+            "sha256": "155aade328fde82f47ec4d01eb9d3a366d8e757fd85319a59ba5c6c0a72b5e48",
+            "quote_present_normalized": true,
+            "checked_at": "2026-12-11T07:33:16.530470+00:00",
+            "note": "Direct source retrieved locally; original-language excerpt matched after whitespace normalization."
           }
         }
       ],
       "watchpoint": "Verify the actual outcome of the 10 Dec Yabloko initiative, obtain 16 Dec postponed November CPI and fresh primary fiscal, fuel-output and regional utility data, and independently corroborate elite bargaining and protest events; watch whether localized appeals become coordinated action.",
-      "publication_note": "Assessment recorded in private canonical archive; public deployment pending maintained local builder, scoped installer and acceptance QA."
+      "publication_note": "Cloud assessment retained with a dated local source-access review. All accepted scores remain null; generated publication and application acceptance are recorded separately from scored-week completion."
     }
   ]
 }
