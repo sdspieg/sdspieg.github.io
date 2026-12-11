@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-08",
+  "release": "2026-12-11",
   "scale": {
     "minimum": 1,
     "maximum": 5,
