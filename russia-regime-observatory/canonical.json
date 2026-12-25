@@ -9136,7 +9136,7 @@
             "elite_divergence": 2.6,
             "public_dissatisfaction": 2.6,
             "mobilized_dissent": 1.4,
-            "structural_stress": 3.0,
+            "structural_stress": 3,
             "coercive_securitization": 3.3,
             "state_capacity_erosion": 2.4,
             "note": "SPIEF exposed competing elite visions; economic slowdown and internet restrictions were becoming politically salient."
@@ -9155,7 +9155,7 @@
           {
             "date": "2026-06-19",
             "elite_rupture": 1.4,
-            "elite_divergence": 3.0,
+            "elite_divergence": 3,
             "public_dissatisfaction": 2.9,
             "mobilized_dissent": 1.4,
             "structural_stress": 3.3,
@@ -9167,7 +9167,7 @@
             "date": "2026-06-26",
             "elite_rupture": 1.5,
             "elite_divergence": 3.1,
-            "public_dissatisfaction": 3.0,
+            "public_dissatisfaction": 3,
             "mobilized_dissent": 1.5,
             "structural_stress": 3.5,
             "coercive_securitization": 3.6,
@@ -9202,7 +9202,7 @@
             "elite_divergence": 3.4,
             "public_dissatisfaction": 3.4,
             "mobilized_dissent": 1.6,
-            "structural_stress": 4.0,
+            "structural_stress": 4,
             "coercive_securitization": 3.8,
             "state_capacity_erosion": 3.6,
             "note": "Business climate deteriorated sharply; billionaire asset hedging suggested exit rather than voice."
@@ -9213,7 +9213,7 @@
             "elite_divergence": 3.6,
             "public_dissatisfaction": 3.4,
             "mobilized_dissent": 1.7,
-            "structural_stress": 4.0,
+            "structural_stress": 4,
             "coercive_securitization": 3.9,
             "state_capacity_erosion": 3.7,
             "note": "Pressure widened around the Rotenberg patronage network; fuel triage increasingly privileged the center over the periphery."
@@ -9225,7 +9225,7 @@
             "public_dissatisfaction": 3.5,
             "mobilized_dissent": 1.7,
             "structural_stress": 4.1,
-            "coercive_securitization": 4.0,
+            "coercive_securitization": 4,
             "state_capacity_erosion": 3.8,
             "note": "Technocratic room narrowed; fuel emergency became semi-permanent; Telegram controls antagonized loyalist constituencies."
           },
@@ -9236,14 +9236,14 @@
             "public_dissatisfaction": 3.5,
             "mobilized_dissent": 1.7,
             "structural_stress": 4.2,
-            "coercive_securitization": 4.0,
-            "state_capacity_erosion": 4.0,
+            "coercive_securitization": 4,
+            "state_capacity_erosion": 4,
             "note": "Russia imported refined fuel while exporting crude; Melnichenko-style strategic divergence became more salient."
           },
           {
             "date": "2026-08-14",
-            "elite_rupture": 2.0,
-            "elite_divergence": 4.0,
+            "elite_rupture": 2,
+            "elite_divergence": 4,
             "public_dissatisfaction": 3.6,
             "mobilized_dissent": 1.7,
             "structural_stress": 4.2,
@@ -9253,8 +9253,8 @@
           },
           {
             "date": "2026-08-21",
-            "elite_rupture": 2.0,
-            "elite_divergence": 4.0,
+            "elite_rupture": 2,
+            "elite_divergence": 4,
             "public_dissatisfaction": 3.8,
             "mobilized_dissent": 1.8,
             "structural_stress": 4.3,
@@ -9264,10 +9264,10 @@
           },
           {
             "date": "2026-08-28",
-            "elite_rupture": 2.0,
-            "elite_divergence": 4.0,
+            "elite_rupture": 2,
+            "elite_divergence": 4,
             "public_dissatisfaction": 3.8,
-            "mobilized_dissent": 2.0,
+            "mobilized_dissent": 2,
             "structural_stress": 4.4,
             "coercive_securitization": 4.4,
             "state_capacity_erosion": 4.3,
@@ -9275,10 +9275,10 @@
           },
           {
             "date": "2026-09-04",
-            "elite_rupture": 2.0,
+            "elite_rupture": 2,
             "elite_divergence": 4.1,
             "public_dissatisfaction": 3.9,
-            "mobilized_dissent": 2.0,
+            "mobilized_dissent": 2,
             "structural_stress": 4.4,
             "coercive_securitization": 4.5,
             "state_capacity_erosion": 4.3,
@@ -9286,10 +9286,10 @@
           },
           {
             "date": "2026-09-11",
-            "elite_rupture": 2.0,
+            "elite_rupture": 2,
             "elite_divergence": 4.1,
             "public_dissatisfaction": 4.1,
-            "mobilized_dissent": 2.0,
+            "mobilized_dissent": 2,
             "structural_stress": 4.5,
             "coercive_securitization": 4.5,
             "state_capacity_erosion": 4.4,
@@ -9323,7 +9323,7 @@
             "elite_divergence": 2.6,
             "public_dissatisfaction": 2.6,
             "mobilized_dissent": 1.4,
-            "structural_stress": 3.0,
+            "structural_stress": 3,
             "coercive_securitization": 3.3,
             "state_capacity_erosion": 2.4,
             "note": "SPIEF exposed competing elite visions; economic slowdown and internet restrictions were becoming politically salient."
@@ -9342,7 +9342,7 @@
           {
             "date": "2026-06-19",
             "elite_rupture": 1.4,
-            "elite_divergence": 3.0,
+            "elite_divergence": 3,
             "public_dissatisfaction": 2.9,
             "mobilized_dissent": 1.4,
             "structural_stress": 3.3,
@@ -9354,7 +9354,7 @@
             "date": "2026-06-26",
             "elite_rupture": 1.5,
             "elite_divergence": 3.1,
-            "public_dissatisfaction": 3.0,
+            "public_dissatisfaction": 3,
             "mobilized_dissent": 1.5,
             "structural_stress": 3.5,
             "coercive_securitization": 3.6,
@@ -9389,7 +9389,7 @@
             "elite_divergence": 3.4,
             "public_dissatisfaction": 3.4,
             "mobilized_dissent": 1.6,
-            "structural_stress": 4.0,
+            "structural_stress": 4,
             "coercive_securitization": 3.8,
             "state_capacity_erosion": 3.6,
             "note": "Business climate deteriorated sharply; billionaire asset hedging suggested exit rather than voice."
@@ -9400,7 +9400,7 @@
             "elite_divergence": 3.6,
             "public_dissatisfaction": 3.4,
             "mobilized_dissent": 1.7,
-            "structural_stress": 4.0,
+            "structural_stress": 4,
             "coercive_securitization": 3.9,
             "state_capacity_erosion": 3.7,
             "note": "Pressure widened around the Rotenberg patronage network; fuel triage increasingly privileged the center over the periphery."
@@ -9412,7 +9412,7 @@
             "public_dissatisfaction": 3.5,
             "mobilized_dissent": 1.7,
             "structural_stress": 4.1,
-            "coercive_securitization": 4.0,
+            "coercive_securitization": 4,
             "state_capacity_erosion": 3.8,
             "note": "Technocratic room narrowed; fuel emergency became semi-permanent; Telegram controls antagonized loyalist constituencies."
           },
@@ -9423,14 +9423,14 @@
             "public_dissatisfaction": 3.5,
             "mobilized_dissent": 1.7,
             "structural_stress": 4.2,
-            "coercive_securitization": 4.0,
-            "state_capacity_erosion": 4.0,
+            "coercive_securitization": 4,
+            "state_capacity_erosion": 4,
             "note": "Russia imported refined fuel while exporting crude; Melnichenko-style strategic divergence became more salient."
           },
           {
             "date": "2026-08-14",
-            "elite_rupture": 2.0,
-            "elite_divergence": 4.0,
+            "elite_rupture": 2,
+            "elite_divergence": 4,
             "public_dissatisfaction": 3.6,
             "mobilized_dissent": 1.7,
             "structural_stress": 4.2,
@@ -9440,8 +9440,8 @@
           },
           {
             "date": "2026-08-21",
-            "elite_rupture": 2.0,
-            "elite_divergence": 4.0,
+            "elite_rupture": 2,
+            "elite_divergence": 4,
             "public_dissatisfaction": 3.8,
             "mobilized_dissent": 1.8,
             "structural_stress": 4.3,
@@ -9451,10 +9451,10 @@
           },
           {
             "date": "2026-08-28",
-            "elite_rupture": 2.0,
-            "elite_divergence": 4.0,
+            "elite_rupture": 2,
+            "elite_divergence": 4,
             "public_dissatisfaction": 3.8,
-            "mobilized_dissent": 2.0,
+            "mobilized_dissent": 2,
             "structural_stress": 4.4,
             "coercive_securitization": 4.4,
             "state_capacity_erosion": 4.3,
@@ -9462,10 +9462,10 @@
           },
           {
             "date": "2026-09-04",
-            "elite_rupture": 2.0,
+            "elite_rupture": 2,
             "elite_divergence": 4.1,
             "public_dissatisfaction": 3.9,
-            "mobilized_dissent": 2.0,
+            "mobilized_dissent": 2,
             "structural_stress": 4.4,
             "coercive_securitization": 4.5,
             "state_capacity_erosion": 4.3,
@@ -9473,10 +9473,10 @@
           },
           {
             "date": "2026-09-11",
-            "elite_rupture": 2.0,
+            "elite_rupture": 2,
             "elite_divergence": 4.1,
             "public_dissatisfaction": 4.1,
-            "mobilized_dissent": 2.0,
+            "mobilized_dissent": 2,
             "structural_stress": 4.5,
             "coercive_securitization": 4.5,
             "state_capacity_erosion": 4.4,
@@ -12315,6 +12315,871 @@
       ],
       "watchpoint": "Verify the actual outcome of the 10 Dec Yabloko initiative, obtain 16 Dec postponed November CPI and fresh primary fiscal, fuel-output and regional utility data, and independently corroborate elite bargaining and protest events; watch whether localized appeals become coordinated action.",
       "publication_note": "Cloud assessment retained with a dated local source-access review. All accepted scores remain null; generated publication and application acceptance are recorded separately from scored-week completion."
+    },
+    {
+      "date": "2026-12-18",
+      "status": "scoring_incomplete",
+      "published_at": "2026-12-18T07:55:16+01:00",
+      "reporting_window": {
+        "after": "2026-12-11T08:00:49+01:00",
+        "through": "2026-12-18T07:55:16+01:00"
+      },
+      "summary": "New evidence complicates a one-directional stress interpretation: actual November annual inflation rose, defence spending reportedly reached 8% of GDP, and winter heat failures occurred in multiple regions; nevertheless seasonally adjusted inflation and weekly price growth eased, delayed Rosstat output resumed, and the newly released November Levada survey shows improved economic expectations. November retrospective protest monitoring demonstrates localized mobilization around service grievances, not a current-week coordinated rupture. December judicial actions document ongoing coercion. Official military centralization shows visible coordination, not private elite consensus.",
+      "scoring_gap": "All accepted scores and provisional numerical candidates null: conflicting economic and capacity signals, incomplete current-week independent elite/mobilization evidence, incomplete coercion counterevidence, primary fiscal scope and survey chart gaps. Prospective v2 rubric and validation note reviewed; historical original anchors and numerical confidence remain unrecovered. No composite or overview_findings. The next assessment begins at the early cutoff. The later rate decision belongs to that assessment.",
+      "scores": {
+        "elite_rupture": null,
+        "elite_divergence": null,
+        "public_dissatisfaction": null,
+        "mobilized_dissent": null,
+        "structural_stress": null,
+        "coercive_securitization": null,
+        "state_capacity_erosion": null
+      },
+      "candidate_scores": {
+        "elite_rupture": null,
+        "elite_divergence": null,
+        "public_dissatisfaction": null,
+        "mobilized_dissent": null,
+        "structural_stress": null,
+        "coercive_securitization": null,
+        "state_capacity_erosion": null
+      },
+      "rationale": {
+        "elite_rupture": "Formal command coordination is visible at the 17 Dec defence board, including reported recruitment and centralized administration. Garrison closure is a concrete institutional restructuring, but no verified senior defection or coordinated challenge; independent evidence on peripheral removals and private elite behavior is missing. Official coordination cannot demonstrate unchanged rupture. No defensible numerical candidate.",
+        "elite_divergence": "Defence spending and procurement reprioritization, and Garrison restructuring, indicate distributional trade-offs. Official savings claims and centralized implementation are counterevidence to open paralysis; Reuters overrun comparison needs category reconciliation. No verified current cross-faction disagreements or asset-transfer census; no numerical candidate.",
+        "public_dissatisfaction": "Newly released 17 Dec Levada November economic responses show improving expectations relative to July despite higher actual annual CPI and rising reported inflation expectations. Prior 68% peace preference and 71% military support come from the same November wave, not new measurements. The release introduction contradicts detailed good/bad labels; chart and December independent polling pending. Conflicting economic and attitude evidence prevents precise 4.2 carry-forward.",
+        "mobilized_dissent": "Activatica's November retrospective documents localized action, notably utility grievances, while earlier Levada protest willingness was low. These measure different things and periods. No current-week verified turnout census or outcome of 10 Dec Yabloko initiative; reported punitive cases are not current coordinated protest. No defensible numerical candidate.",
+        "structural_stress": "Annual inflation rose and fuel prices continued rising; defence ministry spending reportedly 8% GDP. Counterevidence: weekly CPI and seasonally adjusted monthly inflation slowed, procurement savings are claimed, and survey economic expectations improved. Current multi-refinery output, rationing, fiscal outturn, bank and bond data missing; budget scope mismatch unresolved. Ceiling continuity not established, no candidate.",
+        "coercive_securitization": "The 17 Dec in-absentia sentence, reported extension of compulsory treatment and administrative penalties demonstrate different legal instruments; dynamic OVD stock is not incidence. Cases mostly involve preexisting targets, and no comparable current-week release/acquittal, digital restriction or pro-government spillover census was retrieved. Absence of counterexamples is not proof of a ceiling score. No candidate.",
+        "state_capacity_erosion": "Tomsk and Tyumen heating failures demonstrate multi-region winter fragility; repair crews and backup supply provide concrete adaptation evidence. Rosstat actually published its delayed November CPI, partial restoration of statistical output; ministry reports centralized management and recruitment. No verified restoration outcomes, broad failure denominator or fresh refinery series. Neither chronic ceiling impairment nor a numerical reduction is defensible yet. The Tomsk link failed verification. Later corroboration is separate from the original evidence window."
+      },
+      "evidence": [
+        {
+          "publisher": "Interfax (Rosstat)",
+          "date": "2026-12-16",
+          "title": "В России инфляция в ноябре составила 0,81%",
+          "url": "https://www.interfax.ru/business/1136080",
+          "dimension": [
+            "structural_stress",
+            "state_capacity_erosion",
+            "public_dissatisfaction"
+          ],
+          "original": "Годовой показатель ускорился до 7,29%",
+          "translation": "The annual rate accelerated to 7.29%.",
+          "qualification": "November event period; published 16 Dec 19:06 Moscow. Monthly CPI 0.81% vs 0.99% October, annual 7.29% vs 6.87%. 8–14 Dec weekly CPI 0.25% vs 0.31%; gasoline +0.96% weekly and +17.98% YTD. Delayed November release actually appeared, one week after planned 9 Dec date; restoration is positive capacity counterevidence, not evidence that all statistical systems recovered. Household inflation expectations reported 13.8% vs 13.5%; survey field dates and primary CBR release not recovered. Weekly annual estimates and monthly official CPI have different reference dates.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Interfax (Rosstat) — 2026-12-16, [В России инфляция в ноябре составила 0,81%](https://www.interfax.ru/business/1136080).** Original: «Годовой показатель ускорился до 7,29%» — The annual rate accelerated to 7.29%. November event period; published 16 Dec 19:06 Moscow. Monthly CPI 0.81% vs 0.99% October, annual 7.29% vs 6.87%. 8–14 Dec weekly CPI 0.25% vs 0.31%; gasoline +0.96% weekly and +17.98% YTD. Delayed November release actually appeared, one week after planned 9 Dec date; restoration is positive capacity counterevidence, not evidence that all statistical systems recovered. Household inflation expectations reported 13.8% vs 13.5%; survey field dates and primary CBR release not recovered. Weekly annual estimates and monthly official CPI have different reference dates.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:23.192965+00:00",
+            "status": 200,
+            "sha256": "20047588dc25e90220dad1e86e21015a631970f44f845902b2c95230372ebbcc",
+            "final_url": "https://www.interfax.ru/business/1136080",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "Interfax (Bank of Russia)",
+          "date": "2026-12-17",
+          "title": "ЦБ РФ отметил замедление инфляции в ноябре до уровня августа",
+          "url": "https://www.interfax.ru/business/1136324",
+          "dimension": [
+            "structural_stress",
+            "public_dissatisfaction"
+          ],
+          "original": "Сезонно сглаженная инфляция в ноябре снизилась до 0,57%",
+          "translation": "Seasonally adjusted November inflation fell to 0.57%.",
+          "qualification": "Publication body dated 17 Dec, November event period; 0.90% in October. Counterevidence to uniformly accelerating prices; seasonal adjustment and annual rate answer different questions. Primary release and publication clock not recovered.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Interfax (Bank of Russia) — 2026-12-17, [ЦБ РФ отметил замедление инфляции в ноябре до уровня августа](https://www.interfax.ru/business/1136324).** Original: «Сезонно сглаженная инфляция в ноябре снизилась до 0,57%» — Seasonally adjusted November inflation fell to 0.57%. Publication body dated 17 Dec, November event period; 0.90% in October. Counterevidence to uniformly accelerating prices; seasonal adjustment and annual rate answer different questions. Primary release and publication clock not recovered.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:20.846475+00:00",
+            "status": 200,
+            "sha256": "ae23c5b0016c2b80fb42f8d7a9fc707ad56c5b69fbdda5c1f4fd78824425f35d",
+            "final_url": "https://www.interfax.ru/business/1136324",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "Levada Center",
+          "date": "2026-12-17",
+          "title": "Оценки экономической ситуации и экономические ожидания: ноябрь 2026",
+          "url": "https://www.levada.ru/2026/12/17/otsenki-ekonomicheskoj-situatsii-i-ekonomicheskie-ozhidaniya-noyabr-2026/",
+          "dimension": [
+            "public_dissatisfaction"
+          ],
+          "original": "в ноябре число тех, кто ожидает улучшения экономической ситуации в ближайшие месяцы, достигло 46%",
+          "translation": "In November the share expecting economic improvement in the coming months reached 46%.",
+          "qualification": "Fieldwork 17–25 Nov, n=1625 adults, 137 settlements in 50 federal subjects, face-to-face at home; newly published, not a fresh December wave. 33% expect deterioration, down 6 points from July; optimism up 5 points. Detailed text says 53% average, 25% bad, roughly one fifth good; introduction reverses good/bad approximations, a source inconsistency; prefer detailed text and verify chart locally. Economic expectations differ from war support, leadership approval and protest readiness; same wave as earlier peace and protest reports, not independent replication.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Levada Center — 2026-12-17, [Оценки экономической ситуации и экономические ожидания: ноябрь 2026](https://www.levada.ru/2026/12/17/otsenki-ekonomicheskoj-situatsii-i-ekonomicheskie-ozhidaniya-noyabr-2026/).** Original: «в ноябре число тех, кто ожидает улучшения экономической ситуации в ближайшие месяцы, достигло 46%» — In November the share expecting economic improvement in the coming months reached 46%. Fieldwork 17–25 Nov, n=1625 adults, 137 settlements in 50 federal subjects, face-to-face at home; newly published, not a fresh December wave. 33% expect deterioration, down 6 points from July; optimism up 5 points. Detailed text says 53% average, 25% bad, roughly one fifth good; introduction reverses good/bad approximations, a source inconsistency; prefer detailed text and verify chart locally. Economic expectations differ from war support, leadership approval and protest readiness; same wave as earlier peace and protest reports, not independent replication.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:23.847470+00:00",
+            "status": 200,
+            "sha256": "0d51218d6886fabcb1231a358d388e974e1c7ecf1ec165bee65fee294a02d9ab",
+            "final_url": "https://www.levada.ru/2026/12/17/otsenki-ekonomicheskoj-situatsii-i-ekonomicheskie-ozhidaniya-noyabr-2026/",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "Kommersant",
+          "date": "2026-12-17",
+          "title": "Белоусов: работа холдинга «Гарнизон» прекращена",
+          "url": "https://www.kommersant.ru/doc/9187797",
+          "dimension": [
+            "elite_rupture",
+            "elite_divergence",
+            "state_capacity_erosion"
+          ],
+          "original": "Прекратили функционирование пресловутого холдинга \"Гарнизон\"",
+          "translation": "We terminated the operation of the notorious Garrison holding.",
+          "qualification": "17 Dec 18:51 Moscow, ministerial announcement at expanded defence ministry board. Direct ministerial administration and central performance metrics claimed; reorganization and resource redistribution, not a verified factional split or resignation in protest. Timing of actual closure, beneficiary mapping, savings and performance not independently verified.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Kommersant — 2026-12-17, [Белоусов: работа холдинга «Гарнизон» прекращена](https://www.kommersant.ru/doc/9187797).** Original: «Прекратили функционирование пресловутого холдинга \"Гарнизон\"» — We terminated the operation of the notorious Garrison holding. 17 Dec 18:51 Moscow, ministerial announcement at expanded defence ministry board. Direct ministerial administration and central performance metrics claimed; reorganization and resource redistribution, not a verified factional split or resignation in protest. Timing of actual closure, beneficiary mapping, savings and performance not independently verified.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:22.076672+00:00",
+            "status": 200,
+            "sha256": "54dca8099a8bd2f5d067e08e1066a39895516783d26847a4d0edc0ecb3ff0e1d",
+            "final_url": "https://www.kommersant.ru/doc/9187797",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "Interfax",
+          "date": "2026-12-17",
+          "title": "Белоусов оценил расходы бюджета на Минобороны в 8% от ВВП",
+          "url": "https://www.interfax.ru/russia/1136336",
+          "dimension": [
+            "elite_divergence",
+            "structural_stress"
+          ],
+          "original": "порядка 8% от ВВП, против 7,4% в прошлом году",
+          "translation": "Around 8% of GDP, compared with 7.4% last year.",
+          "qualification": "17 Dec event, 18:40 Moscow publication. Minister reports procurement reprioritization and claims savings of RUB1.5tn in a category; 2027 ceiling is a plan, not realized outturn. Official fiscal-military prioritization is visible; no competing public bloc evidenced.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Interfax — 2026-12-17, [Белоусов оценил расходы бюджета на Минобороны в 8% от ВВП](https://www.interfax.ru/russia/1136336).** Original: «порядка 8% от ВВП, против 7,4% в прошлом году» — Around 8% of GDP, compared with 7.4% last year. 17 Dec event, 18:40 Moscow publication. Minister reports procurement reprioritization and claims savings of RUB1.5tn in a category; 2027 ceiling is a plan, not realized outturn. Official fiscal-military prioritization is visible; no competing public bloc evidenced.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:24.336640+00:00",
+            "status": 200,
+            "sha256": "3f11d2f8422321be80de3558b8460e0dc1bf71a13fe2cc4710fd032f8ea62eb9",
+            "final_url": "https://www.interfax.ru/russia/1136336",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "Reuters",
+          "date": "2026-12-17",
+          "title": "Russia spends 54% more than planned on military in 2026",
+          "url": "https://www.reuters.com/world/russia-spends-54-more-than-planned-military-2026-2026-12-17/",
+          "dimension": [
+            "elite_divergence",
+            "structural_stress"
+          ],
+          "original": "",
+          "translation": "English retrieval summary; no verbatim original passage recovered.",
+          "qualification": "17 Dec reported board speech; indexed Reuters summary estimates 18.6tn rubles against 12.1tn planned, +54%. Original article body unavailable in retrieved result; scope comparability between Defence Ministry spending and national-defence budget category needs primary reconciliation before treating 54% as a like-for-like overrun. Same speech as Interfax, not an independent audit. Minister's announced savings are counterevidence to unmitigated pressure.",
+          "provenance": "English indexed retrieval summary, not quotation; Russian original unavailable.",
+          "text": "**Reuters — 2026-12-17, [Russia spends 54% more than planned on military in 2026](https://www.reuters.com/world/russia-spends-54-more-than-planned-military-2026-2026-12-17/).** English retrieval summary; no verbatim original passage recovered. 17 Dec reported board speech; indexed Reuters summary estimates 18.6tn rubles against 12.1tn planned, +54%. Original article body unavailable in retrieved result; scope comparability between Defence Ministry spending and national-defence budget category needs primary reconciliation before treating 54% as a like-for-like overrun. Same speech as Interfax, not an independent audit. Minister's announced savings are counterevidence to unmitigated pressure.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:24.478845+00:00",
+            "status": 401,
+            "sha256": "fc1c3faf1d5c9fb393dd5bef1b39cbfa03936c7083f9e0268a0e42848614b274",
+            "final_url": "https://www.reuters.com/world/russia-spends-54-more-than-planned-military-2026-2026-12-17/",
+            "excerpt_check_note": "Direct retrieval returned HTTP 401. Indexed evidence only."
+          }
+        },
+        {
+          "publisher": "Kommersant",
+          "date": "2026-12-17",
+          "title": "Белоусов: свыше 400 тыс. человек поступили на службу по контракту в 2026 году",
+          "url": "https://www.kommersant.ru/doc/9187752",
+          "dimension": [
+            "elite_rupture",
+            "state_capacity_erosion"
+          ],
+          "original": "В текущем году комплектование осуществлялось в плановом порядке, без сбоев",
+          "translation": "This year staffing proceeded according to plan, without disruptions.",
+          "qualification": "17 Dec event, 18:03 Moscow publication. Minister reports over 400,000 contract entrants in 2026 and 83% staffing of combined grouping. These official claims of recruitment capacity and public command coordination are not independent counts, nor proof of elite cohesion. Medvedev's earlier December claim used potentially different categories; do not add.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Kommersant — 2026-12-17, [Белоусов: свыше 400 тыс. человек поступили на службу по контракту в 2026 году](https://www.kommersant.ru/doc/9187752).** Original: «В текущем году комплектование осуществлялось в плановом порядке, без сбоев» — This year staffing proceeded according to plan, without disruptions. 17 Dec event, 18:03 Moscow publication. Minister reports over 400,000 contract entrants in 2026 and 83% staffing of combined grouping. These official claims of recruitment capacity and public command coordination are not independent counts, nor proof of elite cohesion. Medvedev's earlier December claim used potentially different categories; do not add.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:29.871896+00:00",
+            "status": 200,
+            "sha256": "22014a9d4624eb0b31494d83b4e9c06cf54ad3ec5f6b3f3f6182012de517d63a",
+            "final_url": "https://www.kommersant.ru/doc/9187752",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "Activatica (Newsroom)",
+          "date": "2026-12-16",
+          "title": "Ноябрь 2026: коммунальные проблемы стали главной причиной протестов",
+          "url": "https://activatica.org/content/430bea51-0943-4984-8d86-8a5f69b93005/noyabr-2026-kommunalnye-problemy-stali-glavnoy-prichinoy-protestov",
+          "dimension": [
+            "mobilized_dissent",
+            "public_dissatisfaction",
+            "state_capacity_erosion"
+          ],
+          "original": "команда «Активатики» зафиксировала 252 протестные акции на территории России",
+          "translation": "Activatica's team recorded 252 protest actions within Russia.",
+          "qualification": "Retrospective November monitoring published 16 Dec; 47 actions concerning utilities, roads or transport across 15 regions; 45 environmental actions. Counts are events under the monitor's categories, not unique people or a comprehensive census. Selection bias and heterogeneous forms; not evidence of a coordinated current-week political wave. Newly published counterevidence to inferring no mobilization from low survey willingness, but weekly event dates and independent validation missing.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Activatica (Newsroom) — 2026-12-16, [Ноябрь 2026: коммунальные проблемы стали главной причиной протестов](https://activatica.org/content/430bea51-0943-4984-8d86-8a5f69b93005/noyabr-2026-kommunalnye-problemy-stali-glavnoy-prichinoy-protestov).** Original: «команда «Активатики» зафиксировала 252 протестные акции на территории России» — Activatica's team recorded 252 protest actions within Russia. Retrospective November monitoring published 16 Dec; 47 actions concerning utilities, roads or transport across 15 regions; 45 environmental actions. Counts are events under the monitor's categories, not unique people or a comprehensive census. Selection bias and heterogeneous forms; not evidence of a coordinated current-week political wave. Newly published counterevidence to inferring no mobilization from low survey willingness, but weekly event dates and independent validation missing.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:30.349798+00:00",
+            "status": 200,
+            "sha256": "a0e4d426c890c416613a5b3de9424da76915e7865aeb98818d1fa1eaee714cbe",
+            "final_url": "https://activatica.org/content/430bea51-0943-4984-8d86-8a5f69b93005/noyabr-2026-kommunalnye-problemy-stali-glavnoy-prichinoy-protestov",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "MediaZona",
+          "date": "2026-12-17",
+          "title": "Журналиста Дмитрия Еловского заочно приговорили к 8 годам колонии за посты в Telegram‑канале",
+          "url": "https://zona.media/news/2026/12/17/elovsky",
+          "dimension": [
+            "coercive_securitization"
+          ],
+          "original": "Об этом сообщает корреспондент «Медиазоны» из зала суда в Москве",
+          "translation": "MediaZona's correspondent reports this from the courtroom in Moscow.",
+          "qualification": "17 Dec ruling and 10:01 Moscow report. Eight-year sentence in absentia, not physical incarceration. Underlying posts and prior legal proceedings are older; new event is the sentence. RBC cites court press service (https://www.rbc.ru/rbcfreenews/6b239669f7b18884a774934a), corroborating ruling, not truth of charge.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**MediaZona — 2026-12-17, [Журналиста Дмитрия Еловского заочно приговорили к 8 годам колонии за посты в Telegram‑канале](https://zona.media/news/2026/12/17/elovsky).** Original: «Об этом сообщает корреспондент «Медиазоны» из зала суда в Москве» — MediaZona's correspondent reports this from the courtroom in Moscow. 17 Dec ruling and 10:01 Moscow report. Eight-year sentence in absentia, not physical incarceration. Underlying posts and prior legal proceedings are older; new event is the sentence. RBC cites court press service (https://www.rbc.ru/rbcfreenews/6b239669f7b18884a774934a), corroborating ruling, not truth of charge.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:30.263711+00:00",
+            "status": 200,
+            "sha256": "5edd105c9eb6360b51d1fa286bbd8c11615309827f61c0f28e959824d96b9a93",
+            "final_url": "https://zona.media/news/2026/12/17/elovsky",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "OVD-Info",
+          "date": "2026-12-17",
+          "title": "Шаману Габышеву продлили принудительное лечение. Он предсказал смерть Путина и конец войны",
+          "url": "https://ovd.info/express-news/2026/12/17/shamanu-gabyshevu-prodlili-prinuditelnoe-lechenie-predskazal-smert-putina-i",
+          "dimension": [
+            "coercive_securitization",
+            "mobilized_dissent"
+          ],
+          "original": "Якутский городской суд продлил принудительное лечение шаману Александру Габышеву",
+          "translation": "The Yakutsk City Court extended compulsory treatment of shaman Alexander Gabyshev.",
+          "qualification": "17 Dec 17:24 Moscow report; precise ruling date not independently established from retrieved text. Existing confinement began in 2021, not a new arrest. Current Time (https://www.currenttime.tv/a/sud-gabyshev-lechenie/33922601.html) reports same lawyer's account; not independent medical corroboration. Isolated case, not current organized protest.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**OVD-Info — 2026-12-17, [Шаману Габышеву продлили принудительное лечение. Он предсказал смерть Путина и конец войны](https://ovd.info/express-news/2026/12/17/shamanu-gabyshevu-prodlili-prinuditelnoe-lechenie-predskazal-smert-putina-i).** Original: «Якутский городской суд продлил принудительное лечение шаману Александру Габышеву» — The Yakutsk City Court extended compulsory treatment of shaman Alexander Gabyshev. 17 Dec 17:24 Moscow report; precise ruling date not independently established from retrieved text. Existing confinement began in 2021, not a new arrest. Current Time (https://www.currenttime.tv/a/sud-gabyshev-lechenie/33922601.html) reports same lawyer's account; not independent medical corroboration. Isolated case, not current organized protest.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:30.332403+00:00",
+            "status": 200,
+            "sha256": "a23bde01afbe0328b591ff3954fb84f3a3729b84754d8375a40890eaef88f4d2",
+            "final_url": "https://ovd.info/express-news/2026/12/17/shamanu-gabyshevu-prodlili-prinuditelnoe-lechenie-predskazal-smert-putina-i",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "OVD-Info",
+          "date": "2026-12-16",
+          "title": "В Петербурге троих активистов «Весны» наказали за «пропаганду ЛГБТ»",
+          "url": "https://ovd.info/express-news/2026/12/16/v-peterburge-troikh-aktivistov-vesny-nakazali-za-propagandu-lgbt",
+          "dimension": [
+            "coercive_securitization"
+          ],
+          "original": "Мировой суд в Петербурге назначил административные наказания активистам движения «Весна»",
+          "translation": "A magistrate's court in St Petersburg imposed administrative penalties on Vesna activists.",
+          "qualification": "16 Dec publication, separate ruling date and penalties not recovered from excerpt; attributed to court cards noted by Bumaga. Evidence of expanded legal restrictions, not proof of increased nationwide intensity or current protest turnout.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**OVD-Info — 2026-12-16, [В Петербурге троих активистов «Весны» наказали за «пропаганду ЛГБТ»](https://ovd.info/express-news/2026/12/16/v-peterburge-troikh-aktivistov-vesny-nakazali-za-propagandu-lgbt).** Original: «Мировой суд в Петербурге назначил административные наказания активистам движения «Весна»» — A magistrate's court in St Petersburg imposed administrative penalties on Vesna activists. 16 Dec publication, separate ruling date and penalties not recovered from excerpt; attributed to court cards noted by Bumaga. Evidence of expanded legal restrictions, not proof of increased nationwide intensity or current protest turnout.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:37.730465+00:00",
+            "status": 200,
+            "sha256": "4a9070ad0bac8a4cc832704b89e14c7f14e7bb7b9d4226caa7f56056ec89ad08",
+            "final_url": "https://ovd.info/express-news/2026/12/16/v-peterburge-troikh-aktivistov-vesny-nakazali-za-propagandu-lgbt",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "OVD-Info",
+          "date": "2026-12-17",
+          "title": "ОВД-Инфо — помощь при политических преследованиях в России",
+          "url": "https://ovd.info/",
+          "dimension": [
+            "coercive_securitization"
+          ],
+          "original": "Данные на 17 декабря 2026 года",
+          "translation": "Data as of 17 December 2026.",
+          "qualification": "Dynamic stock snapshot labeled 17 Dec: 5,265 people under politically motivated criminal prosecution, 2,377 of them imprisoned. These are overlapping stock figures, not weekly incident counts; no comparable preceding vintage retrieved, no change inferred.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**OVD-Info — 2026-12-17, [ОВД-Инфо — помощь при политических преследованиях в России](https://ovd.info/).** Original: «Данные на 17 декабря 2026 года» — Data as of 17 December 2026. Dynamic stock snapshot labeled 17 Dec: 5,265 people under politically motivated criminal prosecution, 2,377 of them imprisoned. These are overlapping stock figures, not weekly incident counts; no comparable preceding vintage retrieved, no change inferred.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:39.320919+00:00",
+            "status": 200,
+            "sha256": "07a82b855bce9bfcba0e8e29c54fbda7bfbd5512c6b869fa338a027de538bbb6",
+            "final_url": "https://ovd.info/",
+            "excerpt_check_note": "The current page does not reproduce the archived passage. Treat it as an earlier indexed extract only."
+          }
+        },
+        {
+          "publisher": "TASS via Rambler",
+          "date": "2026-12-17",
+          "title": "В Томске около 4 тыс. человек остались без отопления",
+          "url": "https://news.rambler.ru/incidents/57618686-v-tomske-okolo-4-tys-chelovek-ostalis-bez-otopleniya/",
+          "dimension": [
+            "state_capacity_erosion",
+            "structural_stress"
+          ],
+          "original": "Аварийное отключение теплоснабжения произошло в 26 многоквартирных домах",
+          "translation": "An emergency heat-supply interruption affected 26 apartment buildings.",
+          "qualification": "17 Dec event at 21:50 Tomsk / 17:50 Moscow; 20:23 publication, timezone not stated. Regional emergency service reported 3,962 residents affected and repair crews dispatched. No verified restoration time or war-related causal attribution; isolated incident not nationwide collapse.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Source correction, 25 December.** The [archived link](https://news.rambler.ru/incidents/57618686-v-tomske-okolo-4-tys-chelovek-ostalis-bez-otopleniya/) leads to a different incident. [SibMedia](https://www.sibmedia.ru/tomsk/v-tomske-pri-moroze-pochti-4000-chelovek-ostalis-bez-tepla-iz-za-polomki-truby/) separately reports a Tomsk heating failure on 17 December affecting 26 apartment buildings and a dormitory. This later cross-check cannot verify the timing or wording of the archived TASS extract.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:39.719405+00:00",
+            "status": 200,
+            "sha256": "5c93cdc6e64dab3f5f9114a7368ec01c719ff48775f22bde517c7301959bb155",
+            "final_url": "https://news.rambler.ru/incidents/57618686-v-krasnoyarskom-krae-bolee-180-domov-ostalis-bez-otopleniya/",
+            "excerpt_check_note": "Source mismatch. The linked page now describes Kuragino on 18 December, after the cutoff. Exclude it as direct support for Tomsk."
+          }
+        },
+        {
+          "publisher": "Tyumenskaya oblast segodnya — Evgeniya Nogovitsina",
+          "date": "2026-12-17",
+          "title": "В Тюмени ограничили тепло в домах на Обороне из-за коммунальной аварии",
+          "url": "https://tumentoday.ru/2026/12/17/v_tyumeni_ogranichili_teplo_v_domakh_na_oborone_izza_kommunalnoy_avarii/",
+          "dimension": [
+            "state_capacity_erosion",
+            "structural_stress"
+          ],
+          "original": "Часть потребителей района Дома Обороны временно переведена на резервную схему теплоснабжения",
+          "translation": "Some consumers in the Dom Oborony district were temporarily switched to backup heating supply.",
+          "qualification": "17 Dec damage discovered at 10:05 local, article timestamp 15:14; provider aimed for restoration by 08:00 on 18 Dec, not confirmed achieved. Emergency repair and backup demonstrate residual adaptation as well as winter fragility.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**Tyumenskaya oblast segodnya — Evgeniya Nogovitsina — 2026-12-17, [В Тюмени ограничили тепло в домах на Обороне из-за коммунальной аварии](https://tumentoday.ru/2026/12/17/v_tyumeni_ogranichili_teplo_v_domakh_na_oborone_izza_kommunalnoy_avarii/).** Original: «Часть потребителей района Дома Обороны временно переведена на резервную схему теплоснабжения» — Some consumers in the Dom Oborony district were temporarily switched to backup heating supply. 17 Dec damage discovered at 10:05 local, article timestamp 15:14; provider aimed for restoration by 08:00 on 18 Dec, not confirmed achieved. Emergency repair and backup demonstrate residual adaptation as well as winter fragility.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:39.212956+00:00",
+            "status": 200,
+            "sha256": "5d61f6386c937a040de2c8a018154b12b6a67b6e8d542a15167da2d66e887144",
+            "final_url": "https://tumentoday.ru/2026/12/17/v_tyumeni_ogranichili_teplo_v_domakh_na_oborone_izza_kommunalnoy_avarii/",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          }
+        },
+        {
+          "publisher": "MediaZona",
+          "date": "2026-12-07",
+          "title": "Потери России в войне с Украиной. Сводка «Медиазоны»",
+          "url": "https://zona.media/casualties",
+          "dimension": [],
+          "original": "Последнее обновление списка погибших: 7 декабря 2026 года",
+          "translation": "Last update of the named-death list: 7 December 2026.",
+          "qualification": "Supplementary context only, page rechecked 18 Dec. Named-list vintage 7 Dec; modeled estimate vintage 23 Nov, event cutoff end September. No new aggregate verified; named data accumulate with reporting lag, modeled estimates are not confirmed names, overlapping populations must not be summed. Rosstat archived aggregate through 28 Aug, retrieval 10 Nov, age/location parsing defects remain explicit; no individual registry data or score change.",
+          "provenance": "Indexed publisher/syndication excerpt; short quotation and translation, other content paraphrased.",
+          "text": "**MediaZona — 2026-12-07, [Потери России в войне с Украиной. Сводка «Медиазоны»](https://zona.media/casualties).** Original: «Последнее обновление списка погибших: 7 декабря 2026 года» — Last update of the named-death list: 7 December 2026. Supplementary context only, page rechecked 18 Dec. Named-list vintage 7 Dec; modeled estimate vintage 23 Nov, event cutoff end September. No new aggregate verified; named data accumulate with reporting lag, modeled estimates are not confirmed names, overlapping populations must not be summed. Rosstat archived aggregate through 28 Aug, retrieval 10 Nov, age/location parsing defects remain explicit; no individual registry data or score change.",
+          "reviewed_at": "2026-12-18T07:55:16+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:36:40.842573+00:00",
+            "status": 200,
+            "sha256": "e67add3f5affcf364192744b12bc887e25b3ed8161ce28f55ca3ae72be57dcb3",
+            "final_url": "https://zona.media/casualties",
+            "excerpt_check_note": "The current page does not reproduce the archived passage. Treat it as an earlier indexed extract only."
+          }
+        }
+      ],
+      "watchpoint": "Verify delayed CPI primary release, December CBR survey fieldwork, 18 Dec rate decision only after cutoff in next eligible window, comparable budget categories, actual refinery/fuel output, restoration of heating, December protest outcomes and elite resource bargaining. Obtain independent current-week coverage and direct source checks before reconsidering any score.",
+      "publication_note": "The original assessment is preserved in private Git history. Local publisher checks on 25 December are separate from the original research window."
+    },
+    {
+      "date": "2026-12-25",
+      "status": "scoring_incomplete",
+      "published_at": "2026-12-25T07:55:48+01:00",
+      "reporting_window": {
+        "after": "2026-12-18T07:55:16+01:00",
+        "through": "2026-12-25T07:55:48+01:00"
+      },
+      "summary": "Winter service-delivery fragility now attracts visible central intervention: a media review found heating/hot-water problems in at least 49 regions and Dudinka remained partly unheated. Persistent inflation and continued fuel import plans coexist with functioning policy operations and repair capacity. Business bargaining and reported temporary departure of two systemic-party functionaries warrant monitoring, but are not verified organized elite rupture. A new financial-surveillance commencement is concrete coercive escalation; newly published Levada ratings have contradictory fieldwork metadata and year-end protest reviews are retrospective, not fresh mobilization measures. Separate MediaZona aggregate list crossed 300,000 named confirmed deaths, not an incidence estimate.",
+      "scoring_gap": "All accepted and candidate scores null: inconsistent survey dates, anonymous elite evidence, incomplete comparable current-week protest/coercion denominators and ceiling counterevidence, no realized fiscal/banking or current refinery data. Prospective v2 and validation note reviewed; original historical anchors and numeric confidence unrecovered. No composite or overview_findings. The cloud review closed at 07:55:48 CET. A follow-up news search could not establish comprehensive coverage through 08:00. That interval remains a collection gap.",
+      "scores": {
+        "elite_rupture": null,
+        "elite_divergence": null,
+        "public_dissatisfaction": null,
+        "mobilized_dissent": null,
+        "structural_stress": null,
+        "coercive_securitization": null,
+        "state_capacity_erosion": null
+      },
+      "candidate_scores": {
+        "elite_rupture": null,
+        "elite_divergence": null,
+        "public_dissatisfaction": null,
+        "mobilized_dissent": null,
+        "structural_stress": null,
+        "coercive_securitization": null,
+        "state_capacity_erosion": null
+      },
+      "rationale": {
+        "elite_rupture": "Two unnamed party functionaries reportedly left temporarily (departure dates not established); not documented ruling-coalition defection. Putin-business consultation and governor accountability show formal coordination, not verified private cohesion. Source and date gaps prevent continuity or change judgment.",
+        "elite_divergence": "Shokhin and RBC report bargaining over rates, exchange rate, damage and tax-law exposure; policy trade-offs are visible, but formal dialogue and no documented open paralysis temper interpretation. Closed meeting claims require independent checks; no verified current cross-faction asset or coercive rivalry census. No numerical continuity inference.",
+        "public_dissatisfaction": "New Levada release reports improving direction-of-country sentiment, but its December headline conflicts with November methodology although the directly retrieved percentages sum to 100%. Utilities and inflation suggest concrete grievances; no verified comparable December war-preference or dissatisfaction wave. Prior November peace/military figures are not new. No candidate.",
+        "mobilized_dissent": "Year-end reporting documents varied localized collective and individual actions, but not week-specific incidence. Volgograd's 21 Dec fine concerns July action; judicial reporting cannot be counted as fresh mobilization. No comparable current event/turnout denominator; neither low nor higher score established.",
+        "structural_stress": "14% rate, rising weekly CPI, projected fiscal revenue weakness, confirmed January import plans and wide utility problems reinforce strain. Moderate growth, above-revised-target revenue forecast and planned imports qualify immediate breakdown claims. Fresh bank, bond, refinery output and realized fiscal data lacking; ceiling cannot be automatically retained.",
+        "coercive_securitization": "June law provisions actually effective 24 Dec, and 21 Dec Volgograd retrial fine, indicate expanded financial surveillance and restrictions on grievance expression. Earlier fine reversal demonstrates procedure, not broad easing; retrospective OVD report not weekly count. Actual financial requests, new prosecutions, digital measures and spillover/counterexample census absent; no defensible ceiling continuity.",
+        "state_capacity_erosion": "Multi-region heating problems and Dudinka multi-day interruption with 45 buildings still affected on reported snapshot indicate capacity impairment. Repairs, weekly CPI publication, monetary operation and import arrangements demonstrate adaptation; full restoration, comparable regional baseline and updated refinery/statistical recovery evidence missing. No defensible ceiling continuation or reduction."
+      },
+      "evidence": [
+        {
+          "publisher": "Novaya Gazeta Europe",
+          "date": "2026-12-18",
+          "title": "За связь с Кыневым",
+          "url": "https://novayagazeta.eu/articles/2026/12/18/za-sviaz-s-kynevym",
+          "dimension": [
+            "elite_rupture",
+            "elite_divergence",
+            "coercive_securitization"
+          ],
+          "original": "вынуждены были временно покинуть Россию",
+          "translation": "were compelled to leave Russia temporarily",
+          "qualification": "Alexander Leonidovich reports two senior New People party functionaries temporarily departed amid fears of prosecution linked to Kynev. Exact departure dates and identities not public; anonymous party sources, one did not deny departure but disputed formal cooperation. New publication within window; not a verified senior ruling-coalition defection or public institutional challenge. Meduza repeats same underlying report, not independent corroboration.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Novaya Gazeta Europe — 2026-12-18, [За связь с Кыневым](https://novayagazeta.eu/articles/2026/12/18/za-sviaz-s-kynevym).** Original: «вынуждены были временно покинуть Россию» — were compelled to leave Russia temporarily. Alexander Leonidovich reports two senior New People party functionaries temporarily departed amid fears of prosecution linked to Kynev. Exact departure dates and identities not public; anonymous party sources, one did not deny departure but disputed formal cooperation. New publication within window; not a verified senior ruling-coalition defection or public institutional challenge. Meduza repeats same underlying report, not independent corroboration.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:55.346549+00:00",
+            "status": 200,
+            "sha256": "3ae14375d3e25014f71612ed96bbc48d6c23b387a323225d108a979a8e16eaaf",
+            "final_url": "https://novayagazeta.eu/articles/2026/12/18/za-sviaz-s-kynevym",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "author": "Александр Леонидович",
+          "event_date": null
+        },
+        {
+          "publisher": "Interfax",
+          "date": "2026-12-23",
+          "title": "Путин предложил представителям бизнеса обсудить инвестиционный климат в РФ",
+          "url": "https://www.interfax.ru/russia/1138582",
+          "dimension": [
+            "elite_rupture",
+            "elite_divergence"
+          ],
+          "original": "эта стабильность дает нам основания полагать",
+          "translation": "this stability gives us grounds to believe",
+          "qualification": "23 Dec 22:30 MSK report of that evening's meeting. Putin's public confidence and invitation to discuss investment conditions demonstrate continuing consultation; official rhetoric cannot establish private cohesion.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Interfax — 2026-12-23, [Путин предложил представителям бизнеса обсудить инвестиционный климат в РФ](https://www.interfax.ru/russia/1138582).** Original: «эта стабильность дает нам основания полагать» — this stability gives us grounds to believe. 23 Dec 22:30 MSK report of that evening's meeting. Putin's public confidence and invitation to discuss investment conditions demonstrate continuing consultation; official rhetoric cannot establish private cohesion.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:52.611663+00:00",
+            "status": 200,
+            "sha256": "b6921711ef50a1aa59e65ed8cd71c3f232a288d6fb3b895c400614b879afb5b3",
+            "final_url": "https://www.interfax.ru/russia/1138582",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-23"
+        },
+        {
+          "publisher": "Kommersant",
+          "date": "2026-12-24",
+          "title": "Шохин раскрыл содержание встречи Путина с представителями бизнеса",
+          "url": "https://www.kommersant.ru/doc/9208074",
+          "dimension": [
+            "elite_divergence",
+            "elite_rupture",
+            "structural_stress"
+          ],
+          "original": "ключевую ставку ЦБ, крепкий курс и ущерб от атак беспилотников",
+          "translation": "the central bank policy rate, strong exchange rate and damage from drone attacks",
+          "qualification": "24 Dec 14:34 publication about 23 Dec meeting: RSPP head Shokhin describes discussions of rates, exchange rate and damage; voluntary contributions and foreign-asset temporary management were reportedly not substantively discussed. Evidence of institutional bargaining, not open rupture or verified resolution.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Kommersant — 2026-12-24, [Шохин раскрыл содержание встречи Путина с представителями бизнеса](https://www.kommersant.ru/doc/9208074).** Original: «ключевую ставку ЦБ, крепкий курс и ущерб от атак беспилотников» — the central bank policy rate, strong exchange rate and damage from drone attacks. 24 Dec 14:34 publication about 23 Dec meeting: RSPP head Shokhin describes discussions of rates, exchange rate and damage; voluntary contributions and foreign-asset temporary management were reportedly not substantively discussed. Evidence of institutional bargaining, not open rupture or verified resolution.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:55.070792+00:00",
+            "status": 200,
+            "sha256": "f887fa60b30fb5ce6dda4ff9bfd4f8263245757d6f97cb3b0e59b0c91fd1ad32",
+            "final_url": "https://www.kommersant.ru/doc/9208074",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-23"
+        },
+        {
+          "publisher": "RBC",
+          "date": "2026-12-24",
+          "title": "Бизнес обсудил с Владимиром Путиным «легализацию» в делах о налогах",
+          "url": "https://www.rbc.ru/economics/24/12/2026/6b2cf727600e225fc940e7b0",
+          "dimension": [
+            "elite_divergence",
+            "coercive_securitization"
+          ],
+          "original": "практика вменения легализации денежных средств в налоговых делах",
+          "translation": "the practice of alleging money laundering in tax cases",
+          "qualification": "24 Dec 14:20 publication: unnamed sources say the 23 Dec closed meeting discussed the updated Supreme Court guidance on laundering in tax cases. Reported bargaining over legal exposure, not proven factional defiance or an enacted concession.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**RBC — 2026-12-24, [Бизнес обсудил с Владимиром Путиным «легализацию» в делах о налогах](https://www.rbc.ru/economics/24/12/2026/6b2cf727600e225fc940e7b0).** Original: «практика вменения легализации денежных средств в налоговых делах» — the practice of alleging money laundering in tax cases. 24 Dec 14:20 publication: unnamed sources say the 23 Dec closed meeting discussed the updated Supreme Court guidance on laundering in tax cases. Reported bargaining over legal exposure, not proven factional defiance or an enacted concession.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:53.996621+00:00",
+            "status": 200,
+            "sha256": "18b4f6c092a3600d8542bdde590a5644c755bd332c4a1d26129fd8899ea54668",
+            "final_url": "https://www.rbc.ru/economics/24/12/2026/6b2cf727600e225fc940e7b0",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-23"
+        },
+        {
+          "publisher": "Levada Center",
+          "date": "2026-12-24",
+          "title": "Рейтинги декабря 2026 года: настроения, оценки положения дел в стране, одобрение органов власти",
+          "url": "https://www.levada.ru/2026/12/24/rejtingi-dekabrya-2026-goda-nastroeniya-otsenki-polozheniya-del-v-strane-odobrenie-organov-vlasti/",
+          "dimension": [
+            "public_dissatisfaction"
+          ],
+          "original": "в правильном направлении – 61% (за месяц их доля выросла на 4 п.п.)",
+          "translation": "in the right direction, 61% (up four percentage points over the month)",
+          "qualification": "The 25 December check found 61% right direction, 26% wrong direction and 13% undecided. These sum to 100%. The earlier indexed reading of 57% and total of 96% are superseded. The December title still conflicts with 15–23 November fieldwork among 1,608 respondents. Do not infer a new December wave.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Levada Center — 2026-12-24, [Рейтинги декабря 2026 года: настроения, оценки положения дел в стране, одобрение органов власти](https://www.levada.ru/2026/12/24/rejtingi-dekabrya-2026-goda-nastroeniya-otsenki-polozheniya-del-v-strane-odobrenie-organov-vlasti/).** «в правильном направлении – 61% (за месяц их доля выросла на 4 п.п.)» (in the right direction, 61% (up four percentage points over the month)). The 25 December check found 61% right direction, 26% wrong direction and 13% undecided. These sum to 100%. The earlier indexed reading of 57% and total of 96% are superseded. The December title still conflicts with 15–23 November fieldwork among 1,608 respondents. Do not infer a new December wave.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:58.807753+00:00",
+            "status": 200,
+            "sha256": "74d2353b9bcb996d6c0af7a0ad71297094f9cc9f9e4f0c980a520a4792104e1f",
+            "final_url": "https://www.levada.ru/2026/12/24/rejtingi-dekabrya-2026-goda-nastroeniya-otsenki-polozheniya-del-v-strane-odobrenie-organov-vlasti/",
+            "excerpt_check_note": "Corrected passage verified against publisher text on 25 December. The reason for the discrepancy is unknown."
+          },
+          "event_date": null,
+          "fieldwork_reported": "2026-11-15/2026-11-23",
+          "fieldwork_gap": "Title says December; methods say November."
+        },
+        {
+          "publisher": "Novaya Gazeta Europe",
+          "date": "2026-12-22",
+          "title": "«Хватит нас замедлять!»",
+          "url": "https://novayagazeta.eu/articles/2026/12/22/khvatit-nas-zamedliat",
+          "dimension": [
+            "mobilized_dissent",
+            "public_dissatisfaction"
+          ],
+          "original": "Акции против ограничений на отпуск бензина прошли в пяти регионах",
+          "translation": "Actions against restrictions on gasoline sales took place in five regions",
+          "qualification": "Yulia Kaneva's year-end retrospective covers war, internet restrictions, livestock destruction and fuel grievances; cites Activatica's >400 anti-repression actions in 2026. Historical coverage, not current-week incidence or participant counts; evidence of diverse local grievances, not national coordination.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Novaya Gazeta Europe — 2026-12-22, [«Хватит нас замедлять!»](https://novayagazeta.eu/articles/2026/12/22/khvatit-nas-zamedliat).** Original: «Акции против ограничений на отпуск бензина прошли в пяти регионах» — Actions against restrictions on gasoline sales took place in five regions. Yulia Kaneva's year-end retrospective covers war, internet restrictions, livestock destruction and fuel grievances; cites Activatica's >400 anti-repression actions in 2026. Historical coverage, not current-week incidence or participant counts; evidence of diverse local grievances, not national coordination.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:56.274416+00:00",
+            "status": 200,
+            "sha256": "6ae346007a501d75f7ff865642f7359e31a75b199276b3e2901cbdb3f2dbde50",
+            "final_url": "https://novayagazeta.eu/articles/2026/12/22/khvatit-nas-zamedliat",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "author": "Юлия Канева",
+          "event_period": "2026"
+        },
+        {
+          "publisher": "OVD-Info",
+          "date": "2026-12-23",
+          "title": "В Волгограде запись обращения к Бастрыкину сочли митингом и оштрафовали активистку",
+          "url": "https://ovd.info/express-news/2026/12/23/v-volgograde-zapis-obrashcheniya-k-bastrykinu-sochli-mitingom-i",
+          "dimension": [
+            "mobilized_dissent",
+            "coercive_securitization",
+            "public_dissatisfaction"
+          ],
+          "original": "Съемку полицейские сочли несогласованным митингом",
+          "translation": "Police considered the filming an unauthorized rally",
+          "qualification": "21 Dec retrial reportedly fined a local activist RUB 10,000 for a collective video appeal about fuel access on 16 July; earlier October appeal overturned fine and ordered retrial. Current event is court decision, not a new protest. OVD cites 7×7 citing court; primary ruling pending. Procedural reversal and retrial show both contested legal process and continuing restriction.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**OVD-Info — 2026-12-23, [В Волгограде запись обращения к Бастрыкину сочли митингом и оштрафовали активистку](https://ovd.info/express-news/2026/12/23/v-volgograde-zapis-obrashcheniya-k-bastrykinu-sochli-mitingom-i).** Original: «Съемку полицейские сочли несогласованным митингом» — Police considered the filming an unauthorized rally. 21 Dec retrial reportedly fined a local activist RUB 10,000 for a collective video appeal about fuel access on 16 July; earlier October appeal overturned fine and ordered retrial. Current event is court decision, not a new protest. OVD cites 7×7 citing court; primary ruling pending. Procedural reversal and retrial show both contested legal process and continuing restriction.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:58.892565+00:00",
+            "status": 200,
+            "sha256": "1cbc2d4a5d3f29df7368c445394c81b9e6599b9c5852d38eeec28d47cce2f893",
+            "final_url": "https://ovd.info/express-news/2026/12/23/v-volgograde-zapis-obrashcheniya-k-bastrykinu-sochli-mitingom-i",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-21",
+          "prior_event_date": "2026-07-16"
+        },
+        {
+          "publisher": "Bank of Russia",
+          "date": "2026-12-18",
+          "title": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых",
+          "url": "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm",
+          "dimension": [
+            "structural_stress",
+            "state_capacity_erosion",
+            "elite_divergence"
+          ],
+          "original": "Текущее ценовое давление усилилось. Инфляционные ожидания остаются высокими.",
+          "translation": "Current price pressure has intensified. Inflation expectations remain high.",
+          "qualification": "18 Dec 13:30 MSK, after previous Friday cutoff. Rate remains 14%; underlying inflation estimated 5–7% annualized; capacity loss in sectors contributes. Moderate second-half growth and continued monetary policy operations temper systemic-collapse reading. Conditional future hikes not decisions.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Bank of Russia — 2026-12-18, [Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых](https://www.cbr.ru/press/PR/?file=18122026_133000key.htm).** Original: «Текущее ценовое давление усилилось. Инфляционные ожидания остаются высокими.» — Current price pressure has intensified. Inflation expectations remain high.. 18 Dec 13:30 MSK, after previous Friday cutoff. Rate remains 14%; underlying inflation estimated 5–7% annualized; capacity loss in sectors contributes. Moderate second-half growth and continued monetary policy operations temper systemic-collapse reading. Conditional future hikes not decisions.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:57.855783+00:00",
+            "status": 200,
+            "sha256": "784adfa99235e2dd437f818383d34e500f5ce60a82122338be64c188f26b1499",
+            "final_url": "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-18",
+          "publication_time": "13:30 MSK"
+        },
+        {
+          "publisher": "Interfax / Rosstat",
+          "date": "2026-12-23",
+          "title": "Инфляция в РФ с 15 по 21 декабря составила 0,26%, годовая приблизилась к 7,9%",
+          "url": "https://www.interfax.ru/business/1138552",
+          "dimension": [
+            "structural_stress",
+            "public_dissatisfaction",
+            "state_capacity_erosion"
+          ],
+          "original": "Рост потребительских цен в РФ с 15 по 21 декабря составил 0,26%",
+          "translation": "Consumer prices rose 0.26% in Russia from 15 to 21 December",
+          "qualification": "23 Dec 19:03 MSK; prior week 0.25%, YTD 7.82%. Interfax calculates annual rates 7.87% or 7.94% under different methods, not final December monthly CPI. Continued weekly publication is administrative counterevidence; primary Rosstat bytes not checked.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Interfax / Rosstat — 2026-12-23, [Инфляция в РФ с 15 по 21 декабря составила 0,26%, годовая приблизилась к 7,9%](https://www.interfax.ru/business/1138552).** Original: «Рост потребительских цен в РФ с 15 по 21 декабря составил 0,26%» — Consumer prices rose 0.26% in Russia from 15 to 21 December. 23 Dec 19:03 MSK; prior week 0.25%, YTD 7.82%. Interfax calculates annual rates 7.87% or 7.94% under different methods, not final December monthly CPI. Continued weekly publication is administrative counterevidence; primary Rosstat bytes not checked.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:58.359939+00:00",
+            "status": 200,
+            "sha256": "34ce1f37623135721e908aa288226ba24fb78facee623370dba25e27d50a424a",
+            "final_url": "https://www.interfax.ru/business/1138552",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_period": "2026-12-15/2026-12-21"
+        },
+        {
+          "publisher": "Reuters",
+          "date": "2026-12-23",
+          "title": "Russia's oil and gas revenue seen at six-year low despite price surge",
+          "url": "https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/",
+          "dimension": [
+            "structural_stress",
+            "elite_divergence"
+          ],
+          "original": null,
+          "translation": null,
+          "qualification": "Retrieved Reuters summary estimates 2026 revenue RUB 7.94tn, down 6% and lowest since 2020, below initial target but above revised September forecast; December projected up 63% year on year. Estimates, not audited outturn; fuel subsidies and output declines contribute. No original English passage verified; no quotation invented.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Reuters — 2026-12-23, [Russia's oil and gas revenue seen at six-year low despite price surge](https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/).** Retrieval summary, not a direct quotation. Retrieved Reuters summary estimates 2026 revenue RUB 7.94tn, down 6% and lowest since 2020, below initial target but above revised September forecast; December projected up 63% year on year. Estimates, not audited outturn; fuel subsidies and output declines contribute. No original English passage verified; no quotation invented.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:34:59.891765+00:00",
+            "status": 401,
+            "sha256": "033d9b4ac0a9e0bd7526e307833f809caaa1334e66f4c6202b2b0a18cf5950d7",
+            "final_url": "https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/",
+            "excerpt_check_note": "Direct retrieval returned HTTP 401. Indexed evidence only."
+          },
+          "event_period": "2026"
+        },
+        {
+          "publisher": "Interfax",
+          "date": "2026-12-23",
+          "title": "Россия продолжит импорт бензина в 2027 году",
+          "url": "https://www.interfax.ru/business/1138430",
+          "dimension": [
+            "structural_stress",
+            "state_capacity_erosion"
+          ],
+          "original": "Если будет такая потребность, то будем импортировать",
+          "translation": "If there is such a need, we will import",
+          "qualification": "23 Dec 13:05 MSK, Novak confirmed January purchases arranged; future volumes contingent on demand. Kommersant same day corroborates statement (same speaker, not independent underlying data). Existing export restriction expires 31 January; no extension decided. Imports demonstrate dependency and active adaptation.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Interfax — 2026-12-23, [Россия продолжит импорт бензина в 2027 году](https://www.interfax.ru/business/1138430).** Original: «Если будет такая потребность, то будем импортировать» — If there is such a need, we will import. 23 Dec 13:05 MSK, Novak confirmed January purchases arranged; future volumes contingent on demand. Kommersant same day corroborates statement (same speaker, not independent underlying data). Existing export restriction expires 31 January; no extension decided. Imports demonstrate dependency and active adaptation.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:01.085660+00:00",
+            "status": 200,
+            "sha256": "3435d9f33847c2c3f268ba9d61a54ac7145ccc1ec74b16c62ece28003bc6c6a4",
+            "final_url": "https://www.interfax.ru/business/1138430",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-23"
+        },
+        {
+          "publisher": "Garant / federal law",
+          "date": "2026-06-26",
+          "title": "Федеральный закон от 26.06.2026 № 215-ФЗ",
+          "url": "https://base.garant.ru/414444335/",
+          "dimension": [
+            "coercive_securitization"
+          ],
+          "original": "Статья 1 и пункт 4 статьи 5 вступают в силу с 24 декабря 2026 г.",
+          "translation": "Article 1 and paragraph 4 of Article 5 enter into force on 24 December 2026",
+          "qualification": "Enacted and officially published 26 June; specified provisions effective 24 Dec, genuine implementation milestone not a new enactment. Interfax on 21 Dec reports electronic requests and three-day response requirement; ConsultantPlus specifies three working days and relevant statutory conditions. No current-week verified request count or resulting prosecution.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Garant / federal law — 2026-06-26, [Федеральный закон от 26.06.2026 № 215-ФЗ](https://base.garant.ru/414444335/).** Original: «Статья 1 и пункт 4 статьи 5 вступают в силу с 24 декабря 2026 г.» — Article 1 and paragraph 4 of Article 5 enter into force on 24 December 2026. Enacted and officially published 26 June; specified provisions effective 24 Dec, genuine implementation milestone not a new enactment. Interfax on 21 Dec reports electronic requests and three-day response requirement; ConsultantPlus specifies three working days and relevant statutory conditions. No current-week verified request count or resulting prosecution.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:01.361519+00:00",
+            "status": 403,
+            "sha256": "d48782a6d126baadc69beef3f37a643f10798916bc8e4460a3deacc36fbb8b51",
+            "final_url": "https://base.garant.ru/414444335/",
+            "excerpt_check_note": "Direct retrieval returned HTTP 403. Indexed evidence only."
+          },
+          "event_date": "2026-12-24"
+        },
+        {
+          "publisher": "Interfax",
+          "date": "2026-12-21",
+          "title": "С 24 декабря механизм обмена данными о счетах и вкладах иноагентов будет ускорен",
+          "url": "https://m.interfax.ru/1137879",
+          "dimension": [
+            "coercive_securitization"
+          ],
+          "original": "Минюст будет запрашивать необходимые сведения в электронной форме",
+          "translation": "The Ministry of Justice will request the necessary information electronically",
+          "qualification": "21 Dec 09:10 MSK report of Volodin statement; banks and authorities to respond to requests within prescribed period. VOA Russian/English 22 Dec independently reports the expansion but relies on same announcement. Statutory commencement confirmed by law, actual use and number affected not established.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Interfax — 2026-12-21, [С 24 декабря механизм обмена данными о счетах и вкладах иноагентов будет ускорен](https://m.interfax.ru/1137879).** Original: «Минюст будет запрашивать необходимые сведения в электронной форме» — The Ministry of Justice will request the necessary information electronically. 21 Dec 09:10 MSK report of Volodin statement; banks and authorities to respond to requests within prescribed period. VOA Russian/English 22 Dec independently reports the expansion but relies on same announcement. Statutory commencement confirmed by law, actual use and number affected not established.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:01.544644+00:00",
+            "status": 200,
+            "sha256": "851c803775ecb0148b7200a28c3ecd761d8d5f47876cd68124814737375d5663",
+            "final_url": "https://m.interfax.ru/1137879",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": "2026-12-21"
+        },
+        {
+          "publisher": "OVD-Info",
+          "date": "2026-12-18",
+          "title": "ОВД-Инфо подводит краткие итоги 2026 года",
+          "url": "https://ovd.info/2026/12/18/ovd-info-podvodit-kratkie-itogi-2026-goda",
+          "dimension": [
+            "coercive_securitization",
+            "mobilized_dissent"
+          ],
+          "original": "рост преследований за «публичное оправдание терроризма»",
+          "translation": "growth in prosecutions for 'public justification of terrorism'",
+          "qualification": "18 Dec 19:49 retrospective monitoring: harsher sentences and financial-transfer prosecutions, restrictions on human rights organizations; full year report due Jan 2027. Retrospective trends not weekly incidence; monitoring capacity itself affected. Counterexamples, comparable denominator and spillover census missing.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**OVD-Info — 2026-12-18, [ОВД-Инфо подводит краткие итоги 2026 года](https://ovd.info/2026/12/18/ovd-info-podvodit-kratkie-itogi-2026-goda).** Original: «рост преследований за «публичное оправдание терроризма»» — growth in prosecutions for 'public justification of terrorism'. 18 Dec 19:49 retrospective monitoring: harsher sentences and financial-transfer prosecutions, restrictions on human rights organizations; full year report due Jan 2027. Retrospective trends not weekly incidence; monitoring capacity itself affected. Counterexamples, comparable denominator and spillover census missing.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:02.348778+00:00",
+            "status": 200,
+            "sha256": "5f0c31b6d0229f0037664544dcb1eaab1da71f975121c444878c3c97f45b0655",
+            "final_url": "https://ovd.info/2026/12/18/ovd-info-podvodit-kratkie-itogi-2026-goda",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_period": "2026"
+        },
+        {
+          "publisher": "The Insider",
+          "date": "2026-12-24",
+          "title": "Более половины регионов России столкнулись с проблемами с отоплением и горячей водой за последнюю неделю",
+          "url": "https://theins.org/news/301035",
+          "dimension": [
+            "state_capacity_erosion",
+            "structural_stress",
+            "public_dissatisfaction"
+          ],
+          "original": "Жители как минимум 49 российских регионов столкнулись с проблемами с отоплением и горячей водой",
+          "translation": "Residents of at least 49 Russian regions encountered heating and hot-water problems",
+          "qualification": "24 Dec 14:20 report reviewing about 500 publications from 16–24 Dec; overlapping period includes two days before nominal reporting start and some older complaints. Media coverage is not complete incidence or region-level severity. Broad geographic evidence of service fragility, not total service failure.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**The Insider — 2026-12-24, [Более половины регионов России столкнулись с проблемами с отоплением и горячей водой за последнюю неделю](https://theins.org/news/301035).** Original: «Жители как минимум 49 российских регионов столкнулись с проблемами с отоплением и горячей водой» — Residents of at least 49 Russian regions encountered heating and hot-water problems. 24 Dec 14:20 report reviewing about 500 publications from 16–24 Dec; overlapping period includes two days before nominal reporting start and some older complaints. Media coverage is not complete incidence or region-level severity. Broad geographic evidence of service fragility, not total service failure.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:03.524322+00:00",
+            "status": 200,
+            "sha256": "e124d43292811c610f9f78ee31d704bb65d0530e5f865eb5f53b96df75337b54",
+            "final_url": "https://theins.org/news/301035",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_period": "2026-12-16/2026-12-24"
+        },
+        {
+          "publisher": "Interfax",
+          "date": "2026-12-24",
+          "title": "Путин призвал губернаторов внимательно относиться к вопросам ЖКХ зимой",
+          "url": "https://www.interfax.ru/russia/1138748",
+          "dimension": [
+            "state_capacity_erosion",
+            "elite_rupture",
+            "elite_divergence"
+          ],
+          "original": "Где деньги, где результаты работы?",
+          "translation": "Where is the money, where are the results of the work?",
+          "qualification": "24 Dec 16:33 MSK: Putin reprimanded regional officials about Dudinka outage beginning 21 Dec (Kommersant says night of 21–22 Dec). 126 residential buildings and 45 social institutions initially affected; electricity restored 22 Dec, heating 74 homes by 24 Dec morning. Later reported 81/126; partial repair and central coordination, not full restoration. Public blame not proof of factional rupture.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**Interfax — 2026-12-24, [Путин призвал губернаторов внимательно относиться к вопросам ЖКХ зимой](https://www.interfax.ru/russia/1138748).** Original: «Где деньги, где результаты работы?» — Where is the money, where are the results of the work?. 24 Dec 16:33 MSK: Putin reprimanded regional officials about Dudinka outage beginning 21 Dec (Kommersant says night of 21–22 Dec). 126 residential buildings and 45 social institutions initially affected; electricity restored 22 Dec, heating 74 homes by 24 Dec morning. Later reported 81/126; partial repair and central coordination, not full restoration. Public blame not proof of factional rupture.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:02.954737+00:00",
+            "status": 200,
+            "sha256": "cb98e6a1f68972b39dfc2ba9ff44eb02ed2b185206c57859bffe236c493347ac",
+            "final_url": "https://www.interfax.ru/russia/1138748",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_period": "2026-12-21/2026-12-24"
+        },
+        {
+          "publisher": "The Insider",
+          "date": "2026-12-24",
+          "title": "В заполярной Дудинке десятки домов три дня стоят без тепла",
+          "url": "https://theins.ru/news/301036",
+          "dimension": [
+            "state_capacity_erosion",
+            "structural_stress"
+          ],
+          "original": "отопление вернули в 81 из 126 пострадавших многоквартирных домов",
+          "translation": "heating was restored to 81 of 126 affected apartment buildings",
+          "qualification": "24 Dec 14:30 report cites local Prospekt Mira; repair deadline unclear. Independently reported local source, underlying administrative counts may overlap with Interfax/Kommersant. Remaining 45 buildings not restored at reported snapshot; no nationwide failure denominator.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**The Insider — 2026-12-24, [В заполярной Дудинке десятки домов три дня стоят без тепла](https://theins.ru/news/301036).** Original: «отопление вернули в 81 из 126 пострадавших многоквартирных домов» — heating was restored to 81 of 126 affected apartment buildings. 24 Dec 14:30 report cites local Prospekt Mira; repair deadline unclear. Independently reported local source, underlying administrative counts may overlap with Interfax/Kommersant. Remaining 45 buildings not restored at reported snapshot; no nationwide failure denominator.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:04.103468+00:00",
+            "status": 200,
+            "sha256": "7232650852328b71c27e55705bd104861d00327f739e78bb3ba4527d3ad0efd2",
+            "final_url": "https://theins.ru/news/301036",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_period": "2026-12-21/2026-12-24"
+        },
+        {
+          "publisher": "MediaZona",
+          "date": "2026-12-18",
+          "title": "Число подвержденных погибших российских военных в Украине превысило 300 тысяч человек",
+          "url": "https://zona.media/news/2026/12/18/threehundred",
+          "dimension": [],
+          "original": "Число подтвержденных погибших на войне в Украине военных превысило 300 тысяч человек",
+          "translation": "The number of confirmed military deaths in the war in Ukraine exceeded 300,000",
+          "qualification": "Separate public aggregate context only. Named list vintage 18 Dec (https://zona.media/casualties); approximate threshold, not deaths occurring this week. Modeled estimate vintage 23 Nov, event cutoff end September per dashboard; 18 Dec article references an estimate of 720,000 as of start September, with missing presumed dead, not comparable named count. Do not add or reconcile populations mechanically. No individual records or score effects; existing roster snapshot and age/location defects unchanged pending validated aggregate update.",
+          "provenance": "Indexed publisher text or attributed retrieval summary; short quoted passages are distinguished from paraphrase. Direct source-byte hash not verified in cloud.",
+          "text": "**MediaZona — 2026-12-18, [Число подвержденных погибших российских военных в Украине превысило 300 тысяч человек](https://zona.media/news/2026/12/18/threehundred).** Original: «Число подтвержденных погибших на войне в Украине военных превысило 300 тысяч человек» — The number of confirmed military deaths in the war in Ukraine exceeded 300,000. Separate public aggregate context only. Named list vintage 18 Dec (https://zona.media/casualties); approximate threshold, not deaths occurring this week. Modeled estimate vintage 23 Nov, event cutoff end September per dashboard; 18 Dec article references an estimate of 720,000 as of start September, with missing presumed dead, not comparable named count. Do not add or reconcile populations mechanically. No individual records or score effects; existing roster snapshot and age/location defects unchanged pending validated aggregate update.",
+          "reviewed_at": "2026-12-25T07:55:48+01:00",
+          "access": {
+            "checked_at": "2026-12-25T07:35:06.712422+00:00",
+            "status": 200,
+            "sha256": "9715dfc2fb3f1c51df7cde87119ce24c826c79b212fd108e0d42baff10f343ff",
+            "final_url": "https://zona.media/news/2026/12/18/threehundred",
+            "excerpt_check_note": "Publisher excerpt matched after whitespace normalization."
+          },
+          "event_date": null,
+          "context_only": true
+        }
+      ],
+      "watchpoint": "Check Levada correction/actual fieldwork, verified elite departure timing and closed meeting outcomes, observed current local protests, law enforcement implementation, Dudinka restoration and comparable national utilities series, January fuel and fiscal actuals. Verify mortality aggregate vintage and event-cutoff definitions without updating roster snapshot or adding overlapping populations.",
+      "publication_note": "The original assessment is preserved in private Git history. Local publisher checks on 25 December are separate from the original research window."
     }
   ]
 }
