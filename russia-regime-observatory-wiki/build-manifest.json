@@ -1,22 +1,22 @@
 {
   "sources": {
-    "project.md": "519d3e3ddf8890e66c4e72e8af17442fed486a9cf566924b50ddeb55b36aa160",
-    "index.md": "9f104dbd48805788c32a2a6da01d0a85396826518aa2465f5f136b25cd039c71",
-    "observatory.md": "71341e5c47af8f02b7492f9de74d086558e15a1927c7c06311aa24c570f15b19",
-    "log.md": "6e3db81a36f06a6cec594cc5d57bc92abe7da5726547750b590a4ddf9d4a60d1",
+    "project.md": "f8eec981fe39a2616bc1f565b8d32b0f606325e92ab96958a07c68a0109f3ecf",
+    "index.md": "e62d39b1fc0ccecccc0cc0cf582c6677f4873e18a8d37f157bc5365365b7dc0d",
+    "observatory.md": "ca38875d8461f011e365a5d9672b1f9b4db60c8ffb6515e25cdd1cf25040b76d",
+    "log.md": "d32eb63e1c7c1d68f29146d489a098bf8490e309b0e01ae172b44a0d7c8ad72e",
     "SCHEMA.md": "df557e10ac791a7a12c3e70dec7f9809ca0592a7bcb6d770eda2b4cea5e89862"
   },
   "house_frame_sha256": "e917de0c6688c5297a6a128c80566e5d2691eea2b50c637d54dffa2888df872a",
   "files": {
-    "architecture.html": "7eaf1f9c5765e37579b63c52163ddd6522caffcccbef5f00e36103ce6b8476e0",
+    "architecture.html": "4383f0329cf4be4d9602769c6a311cea33661abf78311b313cf7d2f12d2c0f4f",
     "assets/ccny_logo.svg": "62d9c7c8cdc62c18460cd29feefef873e36cb9005b7b97238c5913c0ecec860f",
     "assets/clas_mark.svg": "526a274a821efe732e7a3445c75713282801f7fede22e8f8a710cfe9d87df958",
     "assets/gt.svg": "d981e07deb212e8c74a2930183070d3373b79355543e045dcb667a2ec5d47b92",
     "assets/hcss_beeldmerk_light.png": "5f69678ad82aeccc21461b0505faae18df657f64baf07471ba6abf5052efd3ee",
     "assets/rubase_logo.svg": "4e07703a813499f216866158385325137ea2407f26cbd06c0443e686ddad204b",
-    "changes.html": "1e546710b3bb94194d7441018a9adcf1b982f06e2a213e24f1dc8a08b3b0639e",
-    "conventions.html": "62096fc5bca6f09ef7b544aa06cc1c79e561e5702956b5bea2e1a6f052d1e50f",
-    "index.html": "3dee0e3455ad086d78ae9be76a653fa3cbfcff42e23bb64e59e4b0cba5113a39",
-    "navigation.html": "e62cd71155319fc5ae20313deb23191673e283902827ce9d37cb9fd064634668"
+    "changes.html": "ac8b2aa2cbd85185a9b165535f314234667333937545028a075e8ed501fb31cb",
+    "conventions.html": "f9ee80a768194fa073fbd41b5471a70cffc7b3c38311e7cbb14dc508d42c0623",
+    "index.html": "2319356c19fbc82becd2876dbf3c9606777839b0db874ab093651e2cf0217a7a",
+    "navigation.html": "e9e20e3ec543ed2d88cd81f8667a5601529f59ddc6bec11c60fe02f12aaf32df"
   }
 }
